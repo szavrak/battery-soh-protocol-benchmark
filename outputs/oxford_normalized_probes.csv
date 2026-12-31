@@ -1,0 +1,11 @@
+subset,feature,target,n_rows,n_cells,loco_mae_pp,worst_cell_mae_pp
+all_entries,C1dc_q_abs,soh_selfref,518,8,0.39343169946712664,0.8037500222904651
+all_entries,d_efc_leaky,soh_selfref,518,8,0.4355116102866572,0.8105669699602496
+all_entries,q_normalized,soh_selfref,518,8,2.358775877162756e-14,4.375447372838512e-14
+all_entries,throughput_normalized,soh_selfref,518,8,0.09646583046367563,0.20993440539714867
+after_initial_entry,C1dc_q_abs,soh_selfref,510,8,0.39277335168767014,0.8024168219296327
+after_initial_entry,d_efc_leaky,soh_selfref,510,8,0.43538847457679614,0.8100657072670254
+after_initial_entry,q_normalized,soh_selfref,510,8,1.89128096681239e-14,4.780014767840674e-14
+after_initial_entry,throughput_normalized,soh_selfref,510,8,0.09731372003142857,0.2114262996717409
+after_initial_entry,d_efc_causal,soh_selfref,510,8,0.5162308100766636,0.8124004647190951
+after_initial_entry,causal_throughput_normalized,soh_selfref,510,8,0.22586659229824,0.5732721092940045

@@ -1,0 +1,2 @@
+neff_min_for_20_pairs,neff_min_for_10_pairs,neff_min_for_1_pairs,neff_min_friedman_rejects,neff_min_for_20_pairs_wilcoxon,neff_min_for_10_pairs_wilcoxon,neff_min_for_1_pairs_wilcoxon,seed,B,k,n_units,friedman_chi2_obs,friedman_chi2_crit_df9,friedman_chi2_boot_lo,friedman_chi2_boot_hi,friedman_boot_frac_reject,maxt_critical_value,n_ci_excludes_zero,n_holm_bootstrap,n_maxt_singlestep,n_maxt_stepdown,n_pairs
+58.75,45.75,30.0,11.5,46.75,37.0,26.25,20260801,20000,11,76,123.65311004784688,18.307038053275143,80.70305023923447,194.42685406698556,1.0,3.082328308964812,41,30,30,30,55

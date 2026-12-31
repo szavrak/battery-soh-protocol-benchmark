@@ -1,0 +1,6 @@
+method,assumption,neff_median,neff_lo,neff_hi
+naive (folds independent),"Cov(e_i,e_j)=0",76.0,76.0,76.0
+Nadeau-Bengio corrected variance,"random-subsampling covariance, n_test/n_train=1/75",37.74834437086092,37.74834437086092,37.74834437086092
+"design-cluster ICC (age_type x age_temp, 12 clusters)","exchangeable within cluster, m_bar=6.33",53.148661174283916,31.62243847178773,76.0
+"design-cluster ICC (age_type, 3 clusters)","exchangeable within aging mode, m_bar=25.33",18.765458291690855,11.59329821556862,76.0
+seed main-effect covariance (training stochasticity only),"d[i,s]=mu+prot+seed+eps; LOWER BOUND on total covariance",63.57175588210623,12.685063869098585,76.0

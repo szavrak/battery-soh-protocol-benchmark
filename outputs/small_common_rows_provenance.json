@@ -1,0 +1,218 @@
+{
+  "script_sha256": "2ecbc7ac9bc55584800a944f3471a96f966a5d01ff671f2cf092ea1b75155593",
+  "n_models": 11,
+  "n_seeds": 5,
+  "common_subset": "point_idx >= 4, exact key intersection verified",
+  "common_targets": "canonical full-precision tabular labels; float32 neural roundoff checked",
+  "inference": "conditional exploratory comparisons; folds share training data",
+  "inputs": [
+    {
+      "path": "~/battery-data/calce/derived/parts_calce/ExtraTrees_k5_N0.csv",
+      "sha256": "160dd305eb9f9420182e34dded378873e800d77e0e611600ce46b592238f9387"
+    },
+    {
+      "path": "~/battery-data/calce/derived/parts_calce/GRU_k5_N0.csv",
+      "sha256": "1bb050d7393c9d0c3b657e5150db2b94d78f1afb8e4bcd47834490920144cea7"
+    },
+    {
+      "path": "~/battery-data/calce/derived/parts_calce/HistGradientBoosting_k5_N0.csv",
+      "sha256": "ea6e1548ed95976be0f06fa9502c49f2694b7dbcde4941ebc870b5d77689130e"
+    },
+    {
+      "path": "~/battery-data/calce/derived/parts_calce/LSTM_k5_N0.csv",
+      "sha256": "0d126a7a5440f8a22807f6ec5490a8053f0c2743cdb8d5342c9cfb92f136d6ed"
+    },
+    {
+      "path": "~/battery-data/calce/derived/parts_calce/LightGBM_k5_N0.csv",
+      "sha256": "49bb16db04d4de98df3d8be7a4d1515d9f135ec7fa0b7ca039261f3ae5d75b3b"
+    },
+    {
+      "path": "~/battery-data/calce/derived/parts_calce/MLP_k1_N0.csv",
+      "sha256": "950e4515d246099210d6a28406bfd082d7141c12e815fd96005a457e7c25d6ab"
+    },
+    {
+      "path": "~/battery-data/calce/derived/parts_calce/RF-default_k5_N0.csv",
+      "sha256": "9fded584ef8cae0fadbc904a802d1c6609ffb99691ca9e26f682334b0730703a"
+    },
+    {
+      "path": "~/battery-data/calce/derived/parts_calce/RandomForest_k5_N0.csv",
+      "sha256": "91212d2e64a50349ac2a1c0a648b7a6c2ce1e7219c9d6ae35512b58bb8bac8b1"
+    },
+    {
+      "path": "~/battery-data/calce/derived/parts_calce/Ridge_k5_N0.csv",
+      "sha256": "5602672035736a44352dc3a24e093e061646ba77c2351b30fdb07c12571717ec"
+    },
+    {
+      "path": "~/battery-data/calce/derived/parts_calce/TCN_k5_N0.csv",
+      "sha256": "304ecc7819773d9587eb79cdaf719c80db1cf25b6e24a76e478acc79fee7c645"
+    },
+    {
+      "path": "~/battery-data/calce/derived/parts_calce/Transformer_k5_N0.csv",
+      "sha256": "417647a31350c719aba70594e895b16aaf83fa2321d3f8e09801166845513def"
+    },
+    {
+      "path": "~/battery-data/calce/derived/parts_calce/XGBoost_k5_N0.csv",
+      "sha256": "c2852ce81e917d753424f50c18beea534b8a1ed3f0d3e6221edb10ad7076b19f"
+    },
+    {
+      "path": "~/battery-data/nasa/derived/parts_nasa4/ExtraTrees_k5_N0.csv",
+      "sha256": "d910bc7eceba5af16b51abcb35abecb1076da17abb368b1717bce005a3f2f18a"
+    },
+    {
+      "path": "~/battery-data/nasa/derived/parts_nasa4/GRU_k5_N0.csv",
+      "sha256": "a51ace53705632d6a0bc87c26098dfaef4eea9b87178689a414954d9d12ad17a"
+    },
+    {
+      "path": "~/battery-data/nasa/derived/parts_nasa4/HistGradientBoosting_k5_N0.csv",
+      "sha256": "7da0b9281da42c753b16743b37585769f4d1a63bb71f2d2902a5954da27863be"
+    },
+    {
+      "path": "~/battery-data/nasa/derived/parts_nasa4/LSTM_k5_N0.csv",
+      "sha256": "81604bb2b74e1855277cdb3ebfab00999645051d34f86b3c9436b593a230d5b0"
+    },
+    {
+      "path": "~/battery-data/nasa/derived/parts_nasa4/LightGBM_k5_N0.csv",
+      "sha256": "b23b48e1eb39bbdd4b6f067aa1aae9432db356bf1df448be0f790c493ed9f204"
+    },
+    {
+      "path": "~/battery-data/nasa/derived/parts_nasa4/MLP_k1_N0.csv",
+      "sha256": "b37a9986cf06a3b84c073fd1adcd44679435318a4395083ca6ac2dac7c720056"
+    },
+    {
+      "path": "~/battery-data/nasa/derived/parts_nasa4/RF-default_k5_N0.csv",
+      "sha256": "613851a9704b969ed96ee286cf1ee215b167220afa347282ee0348eca32bdf0f"
+    },
+    {
+      "path": "~/battery-data/nasa/derived/parts_nasa4/RandomForest_k5_N0.csv",
+      "sha256": "35f5b513648b1a1e522a3e5fa118dc4ae7520042adca29cc018f7cc2e0ad59e6"
+    },
+    {
+      "path": "~/battery-data/nasa/derived/parts_nasa4/Ridge_k5_N0.csv",
+      "sha256": "294eb51be780dfea60a8d97ec3243289d837ae3e4081cb6bdff3f5b26d52ca88"
+    },
+    {
+      "path": "~/battery-data/nasa/derived/parts_nasa4/TCN_k5_N0.csv",
+      "sha256": "59ab0d0a3478b0992720240471955159f30d4d475e82c537cbdf98360a9bf1b0"
+    },
+    {
+      "path": "~/battery-data/nasa/derived/parts_nasa4/Transformer_k5_N0.csv",
+      "sha256": "263da97846eb514789d0c1a2c7739bf4b1f5a1e0dbba02f3ff54c27870632314"
+    },
+    {
+      "path": "~/battery-data/nasa/derived/parts_nasa4/XGBoost_k5_N0.csv",
+      "sha256": "3db7128c3a028c8185d387f44eb6a7036b52de4c4be2433529047d42184ebc4a"
+    },
+    {
+      "path": "~/battery-data/nasa/derived/parts_nasart/ExtraTrees_k5_N0.csv",
+      "sha256": "e54c27263d7fa4c62b2860e839b68d83301ad9f68f697b0679754f3d946a098c"
+    },
+    {
+      "path": "~/battery-data/nasa/derived/parts_nasart/GRU_k5_N0.csv",
+      "sha256": "155eef1a582b3c9c062d1a064e2d8bce11983f0a2c4a9a4f4aeda4b6d9f6ef91"
+    },
+    {
+      "path": "~/battery-data/nasa/derived/parts_nasart/HistGradientBoosting_k5_N0.csv",
+      "sha256": "b0873670cd0f092f2dfcd61d98bd1cabddea0bed49251fa66ac407edfc68207b"
+    },
+    {
+      "path": "~/battery-data/nasa/derived/parts_nasart/LSTM_k5_N0.csv",
+      "sha256": "4a05f24726dca7eef9b8a8976292b396d55d514f752e023725de84263d9e5c67"
+    },
+    {
+      "path": "~/battery-data/nasa/derived/parts_nasart/LightGBM_k5_N0.csv",
+      "sha256": "8af99ba686148472a2352a86ae1c4f6e22373983a52b73f798a458d917c784b0"
+    },
+    {
+      "path": "~/battery-data/nasa/derived/parts_nasart/MLP_k1_N0.csv",
+      "sha256": "4d5b5808693d7352dd4ea8c2009e2b2e3c774f05ae3f07e085d35c4b89917ed1"
+    },
+    {
+      "path": "~/battery-data/nasa/derived/parts_nasart/RF-default_k5_N0.csv",
+      "sha256": "a1f1f6efcbf382694890bf9c59a94f77613ef04bf6db5af4c09cefe9ae0c6f4e"
+    },
+    {
+      "path": "~/battery-data/nasa/derived/parts_nasart/RandomForest_k5_N0.csv",
+      "sha256": "ff259f8cc6e15378377f0190f0c64ea1692d1c68bc6e24f19169a905123c41e8"
+    },
+    {
+      "path": "~/battery-data/nasa/derived/parts_nasart/Ridge_k5_N0.csv",
+      "sha256": "ff75d12784dd76b1fdfbe5c41e60a4f517d167622db7a61b9d50915ae1378e4d"
+    },
+    {
+      "path": "~/battery-data/nasa/derived/parts_nasart/TCN_k5_N0.csv",
+      "sha256": "ddfb6ec7f806523acc45592767132102079c4d6e0ba2e9ddd5c44846d8eae985"
+    },
+    {
+      "path": "~/battery-data/nasa/derived/parts_nasart/Transformer_k5_N0.csv",
+      "sha256": "660ba7b6e80672bf1a42442190e2c4ba7d5c3b78ee4b14b36f85e6543ac1f543"
+    },
+    {
+      "path": "~/battery-data/nasa/derived/parts_nasart/XGBoost_k5_N0.csv",
+      "sha256": "1f47e56a2ee58e858b4acfa143d7454fabd8e15201674f834d2d34412f82806b"
+    },
+    {
+      "path": "~/battery-data/oxford/derived/dl_parts/BiLSTM_k10_N0.csv",
+      "sha256": "e5d0bbf271936163fd4531ed36231ebeb8fecb25e8645471598c51134672e34b"
+    },
+    {
+      "path": "~/battery-data/oxford/derived/dl_parts/BiLSTM_k5_N0.csv",
+      "sha256": "1d299fd0c7f554d55e52c15c4fc712775f23a8b78c1bf0fe609d02965fb3e80f"
+    },
+    {
+      "path": "~/battery-data/oxford/derived/dl_parts/CNN1D_k10_N0.csv",
+      "sha256": "f62c7980dd9ff61965a51c5032c9e23b823b76c14e1095d2584257bfb1a6250d"
+    },
+    {
+      "path": "~/battery-data/oxford/derived/dl_parts/CNN1D_k5_N0.csv",
+      "sha256": "2330aad5bf72e2502cfd9dc44f561ab45d07ab62a364a7597f561904e147f305"
+    },
+    {
+      "path": "~/battery-data/oxford/derived/dl_parts/GRU_k10_N0.csv",
+      "sha256": "b146d7dc91e610455bb4acc243938f8626df556cf72fa08d08b86c6ab6ce9530"
+    },
+    {
+      "path": "~/battery-data/oxford/derived/dl_parts/GRU_k5_N0.csv",
+      "sha256": "894117f17e5b488668c5af69dd7922b4a41e34907ee4fee48bcf8dbb5e7af900"
+    },
+    {
+      "path": "~/battery-data/oxford/derived/dl_parts/LSTM_k10_N0.csv",
+      "sha256": "5ea018f3b3f65d62bb25d437834f5a1bafbe77b97d506b8febbe927a5b3efd07"
+    },
+    {
+      "path": "~/battery-data/oxford/derived/dl_parts/LSTM_k5_N0.csv",
+      "sha256": "19d7bddc15779abe5e94ef709f2f4d8ad06ce945087824ba95333106847346e2"
+    },
+    {
+      "path": "~/battery-data/oxford/derived/dl_parts/MLP_k1_N0.csv",
+      "sha256": "a362bf26b53e0f5eabbbd57b80a8a7ed6e6582f0c429018190c61f804cff8484"
+    },
+    {
+      "path": "~/battery-data/oxford/derived/dl_parts/Mean_k1_N0.csv",
+      "sha256": "11fc6e010c7fbe5e422cb0c113e2bb58af93dabd1f8c55ba0d6b842bc83e2bb9"
+    },
+    {
+      "path": "~/battery-data/oxford/derived/dl_parts/Ridge_k1_N0.csv",
+      "sha256": "949379272881e34b631beada3bb5a42285c2f822d90ab1557d9061c8c50cc2be"
+    },
+    {
+      "path": "~/battery-data/oxford/derived/dl_parts/TCN_k10_N0.csv",
+      "sha256": "7f26ddc9db960ff914030571b78a239a92877617f059913996d41109eccd1c25"
+    },
+    {
+      "path": "~/battery-data/oxford/derived/dl_parts/TCN_k5_N0.csv",
+      "sha256": "b52cc0637559cb889872bf2bb20ccb8b5d2e52de76b50a8a736af4d2a9c3b736"
+    },
+    {
+      "path": "~/battery-data/oxford/derived/dl_parts/Transformer_k10_N0.csv",
+      "sha256": "95b1be321ba2e7a8eacaf3ca7c11dcb8f8e95381c29c7943708a0122b95cfc3b"
+    },
+    {
+      "path": "~/battery-data/oxford/derived/dl_parts/Transformer_k5_N0.csv",
+      "sha256": "71ce90879682da8b7b670ee5d03b2b65e4fb153bd3f1b6d0f383fad4c9e20dc8"
+    },
+    {
+      "path": "outputs/validation/oxford_tabular_predictions.csv",
+      "sha256": "8605050cfe2643150d74cd255db3cf7c19439bb9149d78c70280e5452b275702"
+    }
+  ]
+}

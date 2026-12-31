@@ -1,0 +1,2778 @@
+{
+  "script_sha256": "7aa73747f127cab7732a8ff8379a1af1a4f247dc464e72ce12e7a9170943555d",
+  "inputs": [
+    {
+      "path": "~/battery-data/kit/derived/kit_features.parquet",
+      "sha256": "1293caf975652248c51766a1754f6e444714ef00476e8124cd20eb1c93276c7d"
+    },
+    {
+      "path": "~/battery-data/kit/derived/checkups.parquet",
+      "sha256": "c7e78288092168081a38f743af15fa9137be0e4504042f3aa440353372bf471f"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/Unnamed entity/Data Structure v05.3.xlsx",
+      "sha256": "dbe70c3178775fff31a73c042478123f4c6f2e12f000aa61d8e2fe8bb7d6e15c"
+    },
+    {
+      "path": "src/kit_features.py",
+      "sha256": "0d8f7a003a9fc5cc1a6b355026cac7c4969682171d46fc0ec612f7f0e8e0a3b8"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eocv2/cell_eocv2_P001_1_S01_C10.csv",
+      "sha256": "897b6af053ec4dc64e8d1d28d86beab97a34f455e9845210e0864a05cff28073"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eisv2/cell_eisv2_P001_1_S01_C10.csv",
+      "sha256": "551efeb4a4dc5ef5be9b872f5a6f2c02ca348f0720b5893aecac494929736722"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_plsv2/cell_plsv2_P001_1_S01_C10.csv",
+      "sha256": "1d762e96c78de17123e1f9d212fd1c0b1164ffdf9312505114887df9f2b02c37"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eocv2/cell_eocv2_P001_2_S04_C09.csv",
+      "sha256": "aeda1aaf3fd65077b4805eecca4779b816d530b310c51b21fa67a58a039dbe1a"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eisv2/cell_eisv2_P001_2_S04_C09.csv",
+      "sha256": "efe62326aae45e2a6d884f71619942acfc11ef175233f1e42ba0dce2bc758e89"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_plsv2/cell_plsv2_P001_2_S04_C09.csv",
+      "sha256": "9f2f85dac95eb86ccb63763a877d50fdf2eca1543662a49245cc5644d0718a5d"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eocv2/cell_eocv2_P001_3_S05_C06.csv",
+      "sha256": "ccf8274a46b5b0a8ce0861fbbff11d183bc8a55ad34373d44851aa40d849ca39"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eisv2/cell_eisv2_P001_3_S05_C06.csv",
+      "sha256": "e0c3871c472d7ae18ac86fd5edae7072476a22a3ef7f02a5db4eb46830d4cf5f"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_plsv2/cell_plsv2_P001_3_S05_C06.csv",
+      "sha256": "365ba721d06c976525117008936db3308ace7530036fb16fd0dc575145a14a38"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eocv2/cell_eocv2_P002_1_S02_C10.csv",
+      "sha256": "1fbed153d374101617a11442157abaf2a02a613698c38b19898239e67104cda1"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eisv2/cell_eisv2_P002_1_S02_C10.csv",
+      "sha256": "da7dc9a5f7495fd8ab317284bc5d5901f49420cbbaf24fcd74e9299f8b9545a7"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_plsv2/cell_plsv2_P002_1_S02_C10.csv",
+      "sha256": "0c799311cc3785d2b19e7ce6da03a6d83b76fd7cbf56d5953dd4c6f5571954f7"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eocv2/cell_eocv2_P002_2_S03_C10.csv",
+      "sha256": "85d681dc40fb4b79dcefacbc36da8de3999aebf11785b1c8a65df47ac72c3257"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eisv2/cell_eisv2_P002_2_S03_C10.csv",
+      "sha256": "d9771f1d0594337e2232cdebbb5e8330f3d47860e1112d02a6c7a13de20024d0"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_plsv2/cell_plsv2_P002_2_S03_C10.csv",
+      "sha256": "e5f05170744d0b39124be21be13c4e2612fcae5a43b52ee964e7c123491f931a"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eocv2/cell_eocv2_P002_3_S04_C10.csv",
+      "sha256": "8d48897e011bd3e19a3fa6540c71c363bd11dab130676d5605eed280110878cd"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eisv2/cell_eisv2_P002_3_S04_C10.csv",
+      "sha256": "dca7b252eb0ed29ee8a40613276570e7c74c1961d23d228aa440ffd579ab0272"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_plsv2/cell_plsv2_P002_3_S04_C10.csv",
+      "sha256": "16d04049d95e1c6c1cf6da48270938105ba69efe62546892fee84e70b4481038"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eocv2/cell_eocv2_P003_1_S01_C11.csv",
+      "sha256": "5ffa48ad104c4f4e5a0f5228580e85deffc6680eeb231e0d70107e4696fad079"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eisv2/cell_eisv2_P003_1_S01_C11.csv",
+      "sha256": "991ad1f620ab49a17861bacbd0cc72616d9573a269fb973fb84fd789764cf5fa"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_plsv2/cell_plsv2_P003_1_S01_C11.csv",
+      "sha256": "e7037d9eb133ff0b41ecfd6965ca92ab0c986d0307ffa9a560eed0bda8700a45"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eocv2/cell_eocv2_P003_2_S02_C11.csv",
+      "sha256": "4e08b670201084343ba7ecf10639fe16bb92205b40a168ea3de5e8b3fb4e4807"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eisv2/cell_eisv2_P003_2_S02_C11.csv",
+      "sha256": "aa04df35429666ecfe12cbe153e5bd5e1536e4b074b7cd4d1cb4f3d4bba656c4"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_plsv2/cell_plsv2_P003_2_S02_C11.csv",
+      "sha256": "7d3366a4cfcebf77d170643dc8a61e0bbf7b0d09c718c1dac0b8b1b9faf8fde7"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eocv2/cell_eocv2_P003_3_S05_C07.csv",
+      "sha256": "a1b5365a06aef1e8f09890301823b390ff52e2c78231444133989b549450072e"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eisv2/cell_eisv2_P003_3_S05_C07.csv",
+      "sha256": "cad8db6bea32461cfda19ba4fa80a67aee25f3c47c90552765a6a9306367feef"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_plsv2/cell_plsv2_P003_3_S05_C07.csv",
+      "sha256": "8efbce4e5e48a57db45119769e211b0643e92c6a837faba4d845dc693d290809"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eocv2/cell_eocv2_P004_1_S03_C11.csv",
+      "sha256": "bcc47d3f53ae07fd44cc8f33c70711531fecc209b39442dfa792b0985a22dfe7"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eisv2/cell_eisv2_P004_1_S03_C11.csv",
+      "sha256": "505d893c8b2f984ddd79a9bc4ab34f355c212372091001281b04d91066d9a296"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_plsv2/cell_plsv2_P004_1_S03_C11.csv",
+      "sha256": "5b95476d57c6134fe4b496dc9630ce05533dae47d3831dccdcc0312590fb1cfa"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eocv2/cell_eocv2_P004_2_S04_C11.csv",
+      "sha256": "d4e6327d08026c53ea9c27234115a77e73e8966de9d6f698ff5e3dbcca260968"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eisv2/cell_eisv2_P004_2_S04_C11.csv",
+      "sha256": "6d0cc5fea9eda8abf909c64b923d7fe86bda498932d7ee205ed2df821ec064bd"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_plsv2/cell_plsv2_P004_2_S04_C11.csv",
+      "sha256": "c3978271911a82b8986d7c9c8a747159cea73e78149fb3d31dbd6c8c17406a35"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eocv2/cell_eocv2_P004_3_S05_C08.csv",
+      "sha256": "1a2b9562451f517d0d69ce527a58c67f4deca1b78d3d4d41653902fd4065d6c2"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eisv2/cell_eisv2_P004_3_S05_C08.csv",
+      "sha256": "92466f70a32fe17b5e5dc51b5e632a97712b604aecfb37777c995e8907ef767d"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_plsv2/cell_plsv2_P004_3_S05_C08.csv",
+      "sha256": "ccdc56b10ac0b9e5e663c543911e75235954f5b951025e0cb0dfb14e59ff9e17"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eocv2/cell_eocv2_P005_1_S07_C09.csv",
+      "sha256": "a61dd3dae9b3e3518e447529fd094498f334ccc5e7e12bfec1d6c39691a95fd9"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eisv2/cell_eisv2_P005_1_S07_C09.csv",
+      "sha256": "c77781b9090c8d247f8a48ea6933e0e4295fe635ed6538a75b878c96e95b0588"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_plsv2/cell_plsv2_P005_1_S07_C09.csv",
+      "sha256": "2fb2ab9bcdab47679b62b5aec4720f293eb5f0244767887c05e16e5fcf158ccd"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eocv2/cell_eocv2_P005_2_S08_C09.csv",
+      "sha256": "bc96738c6f816abe0181d29d3ed5592f6257355852b1cf3c5de4071aba57ec59"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eisv2/cell_eisv2_P005_2_S08_C09.csv",
+      "sha256": "cfea039c7e261a34d7766618ad4f7e4127e502d21f11957c529712d02e60c258"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_plsv2/cell_plsv2_P005_2_S08_C09.csv",
+      "sha256": "370f012ce242e84386697260c0a08f44cf56ecb14e56ea1154da224eb87f9d83"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eocv2/cell_eocv2_P005_3_S09_C09.csv",
+      "sha256": "94eeb3afbe2ffdfa117ae65120c0ff6854dbadca6b9933221e70a80ec9e763f7"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eisv2/cell_eisv2_P005_3_S09_C09.csv",
+      "sha256": "bdc429733e07a5982d8bd52f3f6f57517d89002d6041c6d6ea871b9f5372b9b3"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_plsv2/cell_plsv2_P005_3_S09_C09.csv",
+      "sha256": "b9e0cec03feda3529d41b7c8a51cf3a3c6220ec9cc54ab33b0631dd6fb7b779f"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eocv2/cell_eocv2_P006_1_S06_C10.csv",
+      "sha256": "f988ce8ed50ea2550a767e006d3ac9fabf75cb3c18aed9e53ae54a44edd9a114"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eisv2/cell_eisv2_P006_1_S06_C10.csv",
+      "sha256": "d569c8ad8d8f8abe29d276cdc6784576564e8a4390719339cc3d2408e43e6571"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_plsv2/cell_plsv2_P006_1_S06_C10.csv",
+      "sha256": "83be5cdb503f2d038b38da23be1fb6232da6bb9b17ebf893712aec2883cc546c"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eocv2/cell_eocv2_P006_2_S07_C10.csv",
+      "sha256": "98183ff3732d5f5416a2ed4a1c1e9e26ce0998605507d229f6b9542f0117c1e3"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eisv2/cell_eisv2_P006_2_S07_C10.csv",
+      "sha256": "9ac82bcd2f097f577092e05e20ce44c8f36189050bb0b1d52a5510809a39f630"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_plsv2/cell_plsv2_P006_2_S07_C10.csv",
+      "sha256": "926e7df50a067f6c3a8cc8f1e841fe4ec9037e8350abb5220a902e7e119283ab"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eocv2/cell_eocv2_P006_3_S08_C10.csv",
+      "sha256": "37354f8c1de3d749f9d7c213cc9f3e244482f71d002b438b663829be97b9e17e"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eisv2/cell_eisv2_P006_3_S08_C10.csv",
+      "sha256": "d3b336e6c9d703c63a053a21aa47291498df34d8da4a6868e72ba834dbe8b14a"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_plsv2/cell_plsv2_P006_3_S08_C10.csv",
+      "sha256": "88694da81971bf241967f7abe4d568c2d281ed780044977c03ce94c453dee0cb"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eocv2/cell_eocv2_P007_1_S06_C11.csv",
+      "sha256": "83cb57e4b7d21e543b93644d66a43e4747a3925ce64dde2af54796f7cc5117c0"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eisv2/cell_eisv2_P007_1_S06_C11.csv",
+      "sha256": "535057ef390c0ccb42bc90c83b4d335da948fcaeff07a8ba5d810da2db7c67d7"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_plsv2/cell_plsv2_P007_1_S06_C11.csv",
+      "sha256": "60481bc832890fb7bfc4a0303d7f5a3ddb1f9f5d7e1355a20afa9472fa5d7c46"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eocv2/cell_eocv2_P007_2_S09_C10.csv",
+      "sha256": "9931bbc97c9f4bb58fc9fa904d71d2b466f80a91d45e4feffd093a39c5558dde"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eisv2/cell_eisv2_P007_2_S09_C10.csv",
+      "sha256": "919c9a5a36099649da76781f8c3f7e231cfd915568b87119e10e2f14772a6aee"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_plsv2/cell_plsv2_P007_2_S09_C10.csv",
+      "sha256": "1ca3f51a38c06415b58be89896462baf89337814f057af2224a8dfcd57513e88"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eocv2/cell_eocv2_P007_3_S10_C05.csv",
+      "sha256": "534ac580b51720602b33172626a88d277e4bfc4f343120751239e56c01cf7c8c"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eisv2/cell_eisv2_P007_3_S10_C05.csv",
+      "sha256": "10a0c9b3a3ae48574efa32ecdf121c2800454ee2b74e5f2e1e680c4085dc1c08"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_plsv2/cell_plsv2_P007_3_S10_C05.csv",
+      "sha256": "144d044179bbff4712f36056b4b82b6cdb738a0fd4270e8f47cd7551e11a03a8"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eocv2/cell_eocv2_P008_1_S07_C11.csv",
+      "sha256": "e30ea00700ccc3b8fd23c5408355ec945fb10e4b90a9264c48008f0b5f4fbb6f"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eisv2/cell_eisv2_P008_1_S07_C11.csv",
+      "sha256": "9dbeb5774ff51e2e24bb0b47859fcea4b8c4880d644b070b9b521e8abea2356b"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_plsv2/cell_plsv2_P008_1_S07_C11.csv",
+      "sha256": "bca5c691e432ba5cad0697e575049e2e91d2f6320355d149bd1830ab971a42bd"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eocv2/cell_eocv2_P008_2_S08_C11.csv",
+      "sha256": "d9f70c65e7b402e70224bb3b63ca2a21f55dddb2a34a801ac9435a7272f0e3cf"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eisv2/cell_eisv2_P008_2_S08_C11.csv",
+      "sha256": "5ebfe6c30958fff10c98ec5a4dada69b2201bfbdadbd93d2f116360f9a99959b"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_plsv2/cell_plsv2_P008_2_S08_C11.csv",
+      "sha256": "2fa2e77bdb5bc46a7d6104c17f9c53b7d3ca6e2547e2e8a122b57c114d5cd527"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eocv2/cell_eocv2_P008_3_S09_C11.csv",
+      "sha256": "705b325c2e875f5684277e2ec2cd8433564fcb839c4c3fc60576797665626486"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eisv2/cell_eisv2_P008_3_S09_C11.csv",
+      "sha256": "199c8818a056ee89b51305baf641f225537b9cc174c7664ba39b6d357659306c"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_plsv2/cell_plsv2_P008_3_S09_C11.csv",
+      "sha256": "fe993630c80d4d349feb66eff5f1303224073b632341aa456a16e8e27c200d4e"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eocv2/cell_eocv2_P009_1_S12_C09.csv",
+      "sha256": "effe40d9ffa34d52e8bd30ade71a9720319b9fd333f9f162b1946c1b01a8ccdc"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eisv2/cell_eisv2_P009_1_S12_C09.csv",
+      "sha256": "699afd10e23064eaaac18a53a984bc7f96159eb6f6a338ba14e9d51904290980"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_plsv2/cell_plsv2_P009_1_S12_C09.csv",
+      "sha256": "e5684344507e5898d99bfe8780d49b1c6ae0a9c61152103e684c9048ac1e5b8a"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eocv2/cell_eocv2_P009_2_S13_C09.csv",
+      "sha256": "fb74d3c797c3d9a0d351a91eb7061a24bd0c9060bea67d6eb0a604f133aed58c"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eisv2/cell_eisv2_P009_2_S13_C09.csv",
+      "sha256": "5271180867741e8efca1db2a1f375d3cb6b84d84ea11a8fa7500132a7eaca7ef"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_plsv2/cell_plsv2_P009_2_S13_C09.csv",
+      "sha256": "0f11c350df4d29cdd18c1dafee537797864abf1be5534adf0631c26301add056"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eocv2/cell_eocv2_P009_3_S14_C09.csv",
+      "sha256": "7e3e6ccd3f66fa9939b9ac20698abd6343fc2e048053b026db56387aa2baa2d9"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eisv2/cell_eisv2_P009_3_S14_C09.csv",
+      "sha256": "a70b66594c41511e41aba8b079073001f43ece37abb5adfa940f2850ca350b1a"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_plsv2/cell_plsv2_P009_3_S14_C09.csv",
+      "sha256": "89a44bdc5b1adef43f6e92827819e71aad55b69c86126bfd3d7123b70f4d6719"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eocv2/cell_eocv2_P010_1_S11_C10.csv",
+      "sha256": "0cbc7b62288b1b2fceb1cf86567e5964850e0aa2d9e18bb183f505674dbb0ad9"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eisv2/cell_eisv2_P010_1_S11_C10.csv",
+      "sha256": "990d0b0777c50fb339e751b01540b6eecf9adeb281abdfa21cdb6693e752cc09"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_plsv2/cell_plsv2_P010_1_S11_C10.csv",
+      "sha256": "7f9bc2e20c4f098c0a51128ab3a8eb39cea6246fa15c67b5332213d905c86840"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eocv2/cell_eocv2_P010_2_S12_C10.csv",
+      "sha256": "6e01b7179b3a4e3ba6f1f0e4b259a21ffd1993a785bb6f7b51cb30564379db4e"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eisv2/cell_eisv2_P010_2_S12_C10.csv",
+      "sha256": "fa4de471b6871ad2bdab91d9f09fdb184aa95a44a1fa80c57b5f99317f759561"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_plsv2/cell_plsv2_P010_2_S12_C10.csv",
+      "sha256": "cd96b925e3111e0fc02221afbd6364c161383cc0dafe73097b7bd67115295821"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eocv2/cell_eocv2_P010_3_S13_C10.csv",
+      "sha256": "452b19ba335ed64c6248bfc2a70fcf033e33ff8949b3e6aaf017e94a0a48f8f6"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eisv2/cell_eisv2_P010_3_S13_C10.csv",
+      "sha256": "2a88870bc1cfc2e136b679d987ba7082111f0bda554eae871879c3a8207fe143"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_plsv2/cell_plsv2_P010_3_S13_C10.csv",
+      "sha256": "ea2dbd0b373318e65ed2b40c729ec56955f64419719067c4ec3ba52a1cdb9645"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eocv2/cell_eocv2_P011_1_S10_C11.csv",
+      "sha256": "b2631e58488aa44ffd318919a7c76d24a920eaa0276d86a5af91163c5bcc7e1b"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eisv2/cell_eisv2_P011_1_S10_C11.csv",
+      "sha256": "ac93568fe8f1b0ba1fe6fd002d18b2a1a1c0990bf0754de3099d4bc8450e02d5"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_plsv2/cell_plsv2_P011_1_S10_C11.csv",
+      "sha256": "d49bc573777e8f640fc30602057d0d369d9cbc608ffad7ba3a8e811b1efa0b07"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eocv2/cell_eocv2_P011_2_S11_C11.csv",
+      "sha256": "e3207084ec0b8e3e29c0819e632baf72304a83e68b1dd3ae293d19f660f58adb"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eisv2/cell_eisv2_P011_2_S11_C11.csv",
+      "sha256": "b419d2e6e1162c1518b0ece328f4339a5f5a637f32e366b347ef51db467e0211"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_plsv2/cell_plsv2_P011_2_S11_C11.csv",
+      "sha256": "4f38dd56a2122e786da54bf3735f0962e0e2f644988f44189fe22a0b9aaf4c0e"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eocv2/cell_eocv2_P011_3_S14_C10.csv",
+      "sha256": "6cca0439587d553c1096dec34535263bb488da59f105005cb2e292db6119fbd7"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eisv2/cell_eisv2_P011_3_S14_C10.csv",
+      "sha256": "bb6d26c689fbc4d8b6064d6427fca0cbeeedddd84171945f62e5ab5b23e0f399"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_plsv2/cell_plsv2_P011_3_S14_C10.csv",
+      "sha256": "d911ecdaf7cd25bfb2ed44af3a428d9178374a79abe1967e19e394c29435172f"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eocv2/cell_eocv2_P012_1_S12_C11.csv",
+      "sha256": "9d007622103f43bc01d7b256b5b0c5fe8970269b39e0b73fef2b4f63724eafb6"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eisv2/cell_eisv2_P012_1_S12_C11.csv",
+      "sha256": "720c1b3c0f6e09ac0a8158b9ea67adaefeac235ba056d1cd7e5f58b586beee02"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_plsv2/cell_plsv2_P012_1_S12_C11.csv",
+      "sha256": "d7e6f3923087ead07cef1df15832ad092dafa9cb2ce2421deb327942447823fa"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eocv2/cell_eocv2_P012_2_S13_C11.csv",
+      "sha256": "baf20227101d52bb7bd910cc3fd30464fee7f2fb0804b1acefbc6912d4637aff"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eisv2/cell_eisv2_P012_2_S13_C11.csv",
+      "sha256": "8f369ba9b842e5e663dac785014163fafd4beb52c39c6433da03c862d2ebdb0f"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_plsv2/cell_plsv2_P012_2_S13_C11.csv",
+      "sha256": "72add84db08048d1d9599a3487b62946cac87ecf59ce340ee7214a1a52a9f660"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eocv2/cell_eocv2_P012_3_S14_C11.csv",
+      "sha256": "d6962ea9bdb82da780f5ac9d2d399bf1a76dab785de564d0a0f8498e2569a987"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eisv2/cell_eisv2_P012_3_S14_C11.csv",
+      "sha256": "9389391e5510a37a2d2fbc4af2a94caff25df46f316de2db5f8e449ff462e56a"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_plsv2/cell_plsv2_P012_3_S14_C11.csv",
+      "sha256": "21deff84cc0729e6232ae01001f684da6aa8f1366db9dd693a362662717cd1e5"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eocv2/cell_eocv2_P013_1_S15_C09.csv",
+      "sha256": "7ddfd3c8a713ea86648e870293b1043aa6bd7386081a363d1285ee87eaf357ec"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eisv2/cell_eisv2_P013_1_S15_C09.csv",
+      "sha256": "a102503db279146006463009c8d83e58c3e4faa23c17491740efb893c1389e11"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_plsv2/cell_plsv2_P013_1_S15_C09.csv",
+      "sha256": "81aed153daab1710a38f8e2fb4298233fa32940c65093e148d5cbdf3c24acf3a"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eocv2/cell_eocv2_P013_2_S16_C10.csv",
+      "sha256": "4fc73986976615bcff43bc9cc55ef5701bd44b114865254240beadfc03c68ba9"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eisv2/cell_eisv2_P013_2_S16_C10.csv",
+      "sha256": "dd2345b882d7b621e9f4f00b9308fa5cad65ae5e8e779fcca5945014d38be0ae"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_plsv2/cell_plsv2_P013_2_S16_C10.csv",
+      "sha256": "313f8ef38a46d594dfae4a441400af133829635fff6576138bd760da6d6853ba"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eocv2/cell_eocv2_P013_3_S19_C09.csv",
+      "sha256": "e7c674ed0e5cd644a4eb2b2ec7cec8018250ae4ed791f7e7abae92cd8f8fd874"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eisv2/cell_eisv2_P013_3_S19_C09.csv",
+      "sha256": "a28e0eec7f198818b483842c1f9cb1613502a7dd97fab0bdb2516b66108d0ffc"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_plsv2/cell_plsv2_P013_3_S19_C09.csv",
+      "sha256": "01387a2baf3b8de225a25da8165c2f826b3c4ac65a55963b5a593b09d1aa55ac"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eocv2/cell_eocv2_P014_1_S17_C10.csv",
+      "sha256": "9147b162d9afefe1e715c2a4cf3739cc53a47bc5b96f32753305db76313aa724"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eisv2/cell_eisv2_P014_1_S17_C10.csv",
+      "sha256": "d9e3c40be7ecc042f5f5973a3b27b3d456849e3b3c85a1fdb81ae90cac247668"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_plsv2/cell_plsv2_P014_1_S17_C10.csv",
+      "sha256": "464d4d420fed304ac3372aa068226f41ed97be3b72ad41362c33d7df146ef989"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eocv2/cell_eocv2_P014_2_S18_C10.csv",
+      "sha256": "8fff039e79e03afffd5c94e0821863c10ab34a070697c7ae27a92d9dacbb05dd"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eisv2/cell_eisv2_P014_2_S18_C10.csv",
+      "sha256": "7dc7718ce6651e1d28c33c61e7ddd4348fd4376bfdaae78eb166fa11cb4f5f0f"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_plsv2/cell_plsv2_P014_2_S18_C10.csv",
+      "sha256": "5fae4ae61b99ed92f164fc48c4b93283e3c306736688ef54e57957bb52fd2216"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eocv2/cell_eocv2_P014_3_S19_C10.csv",
+      "sha256": "d98abb3147ad42b4a90971bdb6e05fc2c0000da8b25022e4e6ec61b1671c3ee3"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eisv2/cell_eisv2_P014_3_S19_C10.csv",
+      "sha256": "3f8152f2e14e72e5315a1002cb9d7c12615328eb81adf11b31f8bf9c8f2d15de"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_plsv2/cell_plsv2_P014_3_S19_C10.csv",
+      "sha256": "ccb5230d6ade8be6efc744350e6074eb497e160611bb7bf37b7fce433761a77d"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eocv2/cell_eocv2_P015_1_S15_C10.csv",
+      "sha256": "dad5565c2a51403cb6ae31d818e0cc74708aff489c8b435e5257d8b325cc646e"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eisv2/cell_eisv2_P015_1_S15_C10.csv",
+      "sha256": "8c8d2e0d8d807964b7e99c95e713b94abe7e1d55352ac7aa1899a80774b63a81"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_plsv2/cell_plsv2_P015_1_S15_C10.csv",
+      "sha256": "bc978bd47b388dc8e2eab62f89258a063b69ba2d09090c5d393d13cd1a333bb4"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eocv2/cell_eocv2_P015_2_S16_C11.csv",
+      "sha256": "a23e88666e084beb801bd0ed9794217f524a3a05199ce0933007bf1e543587e0"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eisv2/cell_eisv2_P015_2_S16_C11.csv",
+      "sha256": "eb9bc7b1ec89345688dc9de9b69179f846a5a0908b04f0988ff850bf2555353d"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_plsv2/cell_plsv2_P015_2_S16_C11.csv",
+      "sha256": "1393f9c7ff58d5cb692e3b5fad7dfb81fe0a5c633a6d2f661f1c160ac7c93f58"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eocv2/cell_eocv2_P015_3_S17_C11.csv",
+      "sha256": "2163231b23b17e677472a07298ececcb27dc867d92134b3ba57a8d2f2f95ef89"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eisv2/cell_eisv2_P015_3_S17_C11.csv",
+      "sha256": "1ed98f39df9f4f0ca87e672f6a581643d2c4817bf202e4929e3ca82f925402cd"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_plsv2/cell_plsv2_P015_3_S17_C11.csv",
+      "sha256": "3969ab65f7b9e5612d3dcf1d596ff79f6cab31e6c6b71cbb900bc047d63a6d85"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eocv2/cell_eocv2_P016_1_S15_C11.csv",
+      "sha256": "39d3f12e186d04366ce9e6c1db4c1dd3cbe7503e5e02c44641e38dc341b8c467"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eisv2/cell_eisv2_P016_1_S15_C11.csv",
+      "sha256": "fd012dcc4662d78df1660a00b9bff08af75e887aa99eb795efffba8ac69b355c"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_plsv2/cell_plsv2_P016_1_S15_C11.csv",
+      "sha256": "823f228857ea38fd2fc4b6086cf32ab5bbad89c4ca4e1a10c71a25561a5060e6"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eocv2/cell_eocv2_P016_2_S18_C11.csv",
+      "sha256": "67a8f10739299f83f7f9302afe7317f2357dd1b6727e21bdb4c11bf9ad4e5233"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eisv2/cell_eisv2_P016_2_S18_C11.csv",
+      "sha256": "e989ddbb52ad275f7f0f9e0704979476cadf7df67acbb9b443c85f744e0e7c3f"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_plsv2/cell_plsv2_P016_2_S18_C11.csv",
+      "sha256": "35a4a41ba4571022d5a34ea65bc484150ea40354ed54b32b0b504dfcc3a86762"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eocv2/cell_eocv2_P016_3_S19_C11.csv",
+      "sha256": "aa8ccd5fda2d59e0e9c00285914299947ecbb437b135ee53e15ab836fbda6cf0"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eisv2/cell_eisv2_P016_3_S19_C11.csv",
+      "sha256": "cdb8ef81b6853114b2392172436334fd113fe3e73cc5c7c42c3b2b7b8ecce559"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_plsv2/cell_plsv2_P016_3_S19_C11.csv",
+      "sha256": "d9a6d47ecda29623562d1b11c9a03178804e055e2e1aa35bf696df986fc61a7c"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eocv2/cell_eocv2_P017_1_S01_C08.csv",
+      "sha256": "4865407ac4b8af4d911342ac8aad783aa25d431de88edd6f222022058b020280"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eisv2/cell_eisv2_P017_1_S01_C08.csv",
+      "sha256": "8bfa4c9eafda0f807edb6509dfe75425cc1cbc8147453e5fcd69d85960bee002"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_plsv2/cell_plsv2_P017_1_S01_C08.csv",
+      "sha256": "c5742fa3f2e573a067300705c13e7ca8573deb80207d46317d1d94a704bf812f"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eocv2/cell_eocv2_P017_2_S04_C07.csv",
+      "sha256": "2ad5b480d57d73fd3ba8bb2e7e13f1913bb26065537d738bc114188cf5340c08"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eisv2/cell_eisv2_P017_2_S04_C07.csv",
+      "sha256": "97df15cdf01e7f85e1a87c3cd5ec50d6fc3213aed3f9a5ced11b8a3360800ff0"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_plsv2/cell_plsv2_P017_2_S04_C07.csv",
+      "sha256": "28efa0ecd9d8962157f3734926dc03a338b7b9f06c39ad634c279476ba3e04c4"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eocv2/cell_eocv2_P017_3_S05_C05.csv",
+      "sha256": "f94aa23e9b21e4142bde0f3cca13b72eff885a2627c019079bf21409ed6773f5"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eisv2/cell_eisv2_P017_3_S05_C05.csv",
+      "sha256": "9791be5d5e98e4c0a6d5a48978f54fbc491f819aa299fa5cb475f80134bd14fa"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_plsv2/cell_plsv2_P017_3_S05_C05.csv",
+      "sha256": "4a4f53c37f6c01ec762e3aa5d420de6e2b33cd9458a4cb1d0c18154bc03591f7"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eocv2/cell_eocv2_P018_1_S01_C06.csv",
+      "sha256": "6fa7a4154963b13cb7869ebfa1f1cb87bee5682f3cbe89930ed1843ce74028a4"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eisv2/cell_eisv2_P018_1_S01_C06.csv",
+      "sha256": "ada5a463ffd5aff541f44959e04c2b765d79874807a1403815f5c90a9406edde"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_plsv2/cell_plsv2_P018_1_S01_C06.csv",
+      "sha256": "fc18ec26fac19040862f487090ad0bc0bddc7402b9508b401d3026075aaac842"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eocv2/cell_eocv2_P018_2_S02_C06.csv",
+      "sha256": "401a614673ea5325aacc752462e672ae6bec8cf56441af3cdc7b58b03545ec21"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eisv2/cell_eisv2_P018_2_S02_C06.csv",
+      "sha256": "2711dcaf841d1366a16c62b0cda51e8b8dffe294efd42a6be77105fe7c13bc9e"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_plsv2/cell_plsv2_P018_2_S02_C06.csv",
+      "sha256": "c51a9e48961029d01b309ad0d2193236ee36d3fe89fa4a04cd2a21a2348c7828"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eocv2/cell_eocv2_P018_3_S04_C05.csv",
+      "sha256": "0f491ce4a8ef9e656b0513ab0fdc582a63ff98cbe0436e2ccebd8a71af5fd0e6"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eisv2/cell_eisv2_P018_3_S04_C05.csv",
+      "sha256": "afb37a380878f2f22afc282fd37a347c1cec217632bcd8de5cdfd855f98c609b"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_plsv2/cell_plsv2_P018_3_S04_C05.csv",
+      "sha256": "5810e5e6f8d65d4e12103a48c85df49b7e0ffec8f613c3042fbba1d5badee886"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eocv2/cell_eocv2_P019_1_S01_C04.csv",
+      "sha256": "12db93bcad3508baf296c7831751bdf5c4fba09b968ab1877c77fccf667e8308"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eisv2/cell_eisv2_P019_1_S01_C04.csv",
+      "sha256": "cce73ada8465340c8bba9ee37a42f4c74012d693b82769e02fed8a67599d4852"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_plsv2/cell_plsv2_P019_1_S01_C04.csv",
+      "sha256": "12260fd5b80db66bf71e1e2d73a15f3599af1cc140ef9da9a1fc3cc11a35b9db"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eocv2/cell_eocv2_P019_2_S02_C04.csv",
+      "sha256": "fbff847f33fb28d9f0624bbb21302180bea30d1afc5b085ee2a9342e8ce7e74c"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eisv2/cell_eisv2_P019_2_S02_C04.csv",
+      "sha256": "f78f58fbaf8d7754fffb5d09951cb5ae3b553da15e2cc090f297ad5ca18b7596"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_plsv2/cell_plsv2_P019_2_S02_C04.csv",
+      "sha256": "9871c757de1e277ebfef966418cc6ace49cd30c716edcadcac5e0cf6c1224d80"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eocv2/cell_eocv2_P019_3_S05_C02.csv",
+      "sha256": "9020fbce14aa5e345b40855e8a475bbd1d6780dc5fb595ac326827457ef79687"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eisv2/cell_eisv2_P019_3_S05_C02.csv",
+      "sha256": "ba572c5ea856f8a080e4c0ba7c94203bbf736cde37848339789c48f899d820ca"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_plsv2/cell_plsv2_P019_3_S05_C02.csv",
+      "sha256": "3d4aea82349e45def189140cc4e6101ef093b1fa4081a0e76d7ad1ed5445760c"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eocv2/cell_eocv2_P020_1_S01_C00.csv",
+      "sha256": "0c21a56fb7abebcbe4b85849fb1581999c55145184f49ee25614139a591bf433"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eisv2/cell_eisv2_P020_1_S01_C00.csv",
+      "sha256": "80ac83c23a448d58fb59f63d271e074cc15d13233e683b3b9734039cd848595d"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_plsv2/cell_plsv2_P020_1_S01_C00.csv",
+      "sha256": "5e49d751ebc13bb67fe674370dc856cf556c2e694a24752653b7c57e91764fa0"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eocv2/cell_eocv2_P020_2_S02_C00.csv",
+      "sha256": "5b53a91d3c6c2fac81dc6c6bec81ea57a0abea227bab4ca1ca07374168bcf26b"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eisv2/cell_eisv2_P020_2_S02_C00.csv",
+      "sha256": "378cdfb94116823754df38b3c7a634073a000486a99e1265b170d90f4b81b73f"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_plsv2/cell_plsv2_P020_2_S02_C00.csv",
+      "sha256": "9624e552ac659504519465b160456469306a05a25aa1c539d539ea7813cc36ab"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eocv2/cell_eocv2_P020_3_S03_C00.csv",
+      "sha256": "08cfa94872701bdad7cd646f2ddd46231d39432badae84bff81d791ca758a98c"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eisv2/cell_eisv2_P020_3_S03_C00.csv",
+      "sha256": "166e4866f6b4a94effd04c1e114e4741f4e2f19e0bdbeea46b3f717b081b9ce2"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_plsv2/cell_plsv2_P020_3_S03_C00.csv",
+      "sha256": "af0d4b809ca50319631140be011bb962342b6930f581080421715268bc1e266c"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eocv2/cell_eocv2_P021_1_S02_C08.csv",
+      "sha256": "c6bd48240d651d302c1871c1e836311dc326cc79a7660937a89b9e1bcdb69e87"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eisv2/cell_eisv2_P021_1_S02_C08.csv",
+      "sha256": "32f5abf42616d4e70e033fcdcce5936f5c1a681e4db05eaa21c0197701662176"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_plsv2/cell_plsv2_P021_1_S02_C08.csv",
+      "sha256": "51a50d41cdf99c602fa1caf7cd1a0c6a0c523ae75ef68dc3464b500f2215811b"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eocv2/cell_eocv2_P021_2_S03_C08.csv",
+      "sha256": "faa7823b80e741abbfd01bcbf55af4bde2d480280ed050468874e1ad778e8a2a"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eisv2/cell_eisv2_P021_2_S03_C08.csv",
+      "sha256": "acec94f8c84e248143a8d226417cd6b9a97286dc15d608f8e2b7ce03a702a75b"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_plsv2/cell_plsv2_P021_2_S03_C08.csv",
+      "sha256": "3fdae6fa1740df089e44cbacbfcb1313a0b3af7fd4fc1c9d657343fc972adc16"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eocv2/cell_eocv2_P021_3_S04_C08.csv",
+      "sha256": "519a64f3d90244966f8c05cd314b4409f9083277423d63ca1ccb686100e22cba"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eisv2/cell_eisv2_P021_3_S04_C08.csv",
+      "sha256": "50de734122c23c4aebe4b9a11dc04cec3f39b01b1de2a03a4502e57a788efaf4"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_plsv2/cell_plsv2_P021_3_S04_C08.csv",
+      "sha256": "1f83488c0d6e66e3604059c1e7bf62aad6dc975091cd1181090e132ea564f1c5"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eocv2/cell_eocv2_P022_1_S03_C06.csv",
+      "sha256": "5033d7ce70c480080ad0c723fb2661ad203e8a1209bfdf0a7473b0ad6e2284af"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eisv2/cell_eisv2_P022_1_S03_C06.csv",
+      "sha256": "a88c6fb929dc330a8d59515f01992f0cb84d82b51ee58971b3b049d50a05ae36"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_plsv2/cell_plsv2_P022_1_S03_C06.csv",
+      "sha256": "58ddc5ffc57a4e5de8358eafda2ced26155fdffab000ab32ed3eb86728ad88b5"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eocv2/cell_eocv2_P022_2_S04_C06.csv",
+      "sha256": "8504cc039a20c594093472a8180fa0cda14c74c50ad05a016b7d2f0bcc3bfbf8"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eisv2/cell_eisv2_P022_2_S04_C06.csv",
+      "sha256": "b48b8261a3aa931d2fa7b59640b7aafa64b7f577a972b3b4ea539ca6637e8f50"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_plsv2/cell_plsv2_P022_2_S04_C06.csv",
+      "sha256": "6e71ee271c40ae4248b80116a3876e4c080e324689d3f0b3858c97f7102b591e"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eocv2/cell_eocv2_P022_3_S05_C04.csv",
+      "sha256": "28a3bed2988e25e8e34198e8ac2b71ff722de046ff5e03ebd25c44f617da03db"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eisv2/cell_eisv2_P022_3_S05_C04.csv",
+      "sha256": "3ed19d21cf9756ac29e1ef5266192042522f1e5c982867c85113eb259f127691"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_plsv2/cell_plsv2_P022_3_S05_C04.csv",
+      "sha256": "9dcb8f5c4d0a1133276ec0fe2225b6db539f9ce0aff22049daf9e5f59dcbc1e7"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eocv2/cell_eocv2_P023_1_S03_C04.csv",
+      "sha256": "eca0d3982ac4b366f1080cc25821274501f6fabf703c5d086bc8d55ed4eec7a6"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eisv2/cell_eisv2_P023_1_S03_C04.csv",
+      "sha256": "e89cbde826de91ace516233b5525d3119334b81d7506b21bd54e50275b4b38df"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_plsv2/cell_plsv2_P023_1_S03_C04.csv",
+      "sha256": "9bb586da15ac818aa08f6460936d6a14305b2e89f2e55fd5f09209c4c4602363"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eocv2/cell_eocv2_P023_2_S04_C04.csv",
+      "sha256": "48222039b4a368954a850ac36b6099cd0c7af548e0c3cc25d4c6a28a0c20116c"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eisv2/cell_eisv2_P023_2_S04_C04.csv",
+      "sha256": "457ba04bb810ab5753458001955545b88a78ebfc27762e45fd474e361338202a"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_plsv2/cell_plsv2_P023_2_S04_C04.csv",
+      "sha256": "0568b16210dc177e6bcc5a04c2aa76b30f5c5a946dc69d463835ef3ae4757e51"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eocv2/cell_eocv2_P023_3_S05_C03.csv",
+      "sha256": "3974c84ad680418ed5a96ecbad037d58f58d473d2923efdc67a507dbed2a9072"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eisv2/cell_eisv2_P023_3_S05_C03.csv",
+      "sha256": "5097fd297096dcaa0e060a8c9d5bd7bc13741cb8338c597c6059d338c9ce458a"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_plsv2/cell_plsv2_P023_3_S05_C03.csv",
+      "sha256": "5e2e17a6dbcb9c878b5015504f479edf611570a3f74d183a84dbad3160b7884d"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eocv2/cell_eocv2_P024_1_S01_C01.csv",
+      "sha256": "13f1cfb821c4ee02133e6277ac18a6978aed2bb5bae8390354e14f76318b5c0c"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eisv2/cell_eisv2_P024_1_S01_C01.csv",
+      "sha256": "13fb2a2e91ad5ea93844d6813c7f6a8c94ebb33229ae71b7fbfbf86b2d3c5126"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_plsv2/cell_plsv2_P024_1_S01_C01.csv",
+      "sha256": "cd721aa26abfd3b3de25d0bd35b7a539b94e30f0f9882467d3c01cb8731ad02f"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eocv2/cell_eocv2_P024_2_S04_C00.csv",
+      "sha256": "456426b862513e880160c9b45f23c33f3907b0abe53d3c31ba96c357e221cb7d"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eisv2/cell_eisv2_P024_2_S04_C00.csv",
+      "sha256": "f4974a0297495a86beff18ab4d4de35b1e46bfb96843c45c006009e1e556b950"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_plsv2/cell_plsv2_P024_2_S04_C00.csv",
+      "sha256": "040990c8ef88d4e6ae30d25e1956c1fc6f31c8d2380f1f3f3eec403c4e1ebc41"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eocv2/cell_eocv2_P024_3_S05_C00.csv",
+      "sha256": "063c9b30b5018231b14a57e68e60d9d5eeb86fd48e3f9d4dc100243bbb1b3b0f"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eisv2/cell_eisv2_P024_3_S05_C00.csv",
+      "sha256": "bfdb0b2dfe3797239c35200efef5913d395926a18cf6a873c56e1201614197f2"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_plsv2/cell_plsv2_P024_3_S05_C00.csv",
+      "sha256": "db336d2201b61b0e230c8c73662c46c38cc536eea9a71c70fc738866e40dc24a"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eocv2/cell_eocv2_P025_1_S01_C09.csv",
+      "sha256": "0a390f0b50a71728d80e8c0efbfebb278f0e753f2ea6d25a0dbf0c8d87abe49d"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eisv2/cell_eisv2_P025_1_S01_C09.csv",
+      "sha256": "034d4e334dc14184e835926ee36683fc52913f25d5b796466303e47bc911bbbd"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_plsv2/cell_plsv2_P025_1_S01_C09.csv",
+      "sha256": "01b0fa3531deaec405bebd12ea983118810dee4f35f0cd107b004063f8cb57c7"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eocv2/cell_eocv2_P025_2_S02_C09.csv",
+      "sha256": "4ab84aafa9cf2049727a68900b473d6eb341c88bf56e739cb59c138c64234fe2"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eisv2/cell_eisv2_P025_2_S02_C09.csv",
+      "sha256": "9a1a6834048e62d03813721a020572a96295da1c18352c3dc176f1a05e001a20"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_plsv2/cell_plsv2_P025_2_S02_C09.csv",
+      "sha256": "c9f8b024bd8dae7d798811ec7a605fa7f2be27926804a44d4436a64e4130c54d"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eocv2/cell_eocv2_P025_3_S03_C09.csv",
+      "sha256": "bb558adb8e132dca9dfbfd2ead5b36b92ef3f617dffe8336f19fc2c83a3a07de"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eisv2/cell_eisv2_P025_3_S03_C09.csv",
+      "sha256": "1161b7436e0089a930722aa0cc9fabb430278ebec1d7500be73bbefadca1b502"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_plsv2/cell_plsv2_P025_3_S03_C09.csv",
+      "sha256": "7cac14ca5f9d58a483407c996352a24885591f1d7f03654c2f3e5662d1fd50d2"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eocv2/cell_eocv2_P026_1_S01_C07.csv",
+      "sha256": "52671c9af106cf8d93f7ba8cf4e8dc2aa8294307ac8bc4805b0ead911375dde7"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eisv2/cell_eisv2_P026_1_S01_C07.csv",
+      "sha256": "760133510255d80b2b6d486aba4550de224acc7d6a9af569d39ca9fa425cba63"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_plsv2/cell_plsv2_P026_1_S01_C07.csv",
+      "sha256": "b5a0d7d533232a593e145a3eee540187e0b91b03ef61b2141d9dd4282dbf8060"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eocv2/cell_eocv2_P026_2_S02_C07.csv",
+      "sha256": "0bea56eb222cc95a8afbc63aaa39659862f1069b906a9f9ac12cd8f5cbc53445"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eisv2/cell_eisv2_P026_2_S02_C07.csv",
+      "sha256": "e32e0fcd2faa45c6ea47cad839acbc00815c0c10ed702f94107870e6c78f63d7"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_plsv2/cell_plsv2_P026_2_S02_C07.csv",
+      "sha256": "51912162bdaed1ea290ce683fe59579bd2ceef6189cd5d717d47870f2b980fb4"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eocv2/cell_eocv2_P026_3_S03_C07.csv",
+      "sha256": "476fec74142176155235aecd66f44ff28b29db45ae74baab47ebe51df875e7cf"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eisv2/cell_eisv2_P026_3_S03_C07.csv",
+      "sha256": "f93d245ba1805eebc6a2b4ecea7b34712f60ab8381a614b246a9e42ae56bda04"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_plsv2/cell_plsv2_P026_3_S03_C07.csv",
+      "sha256": "dc2f913cb8f5254eab8f4f2e70218a0498d83b775bb559ecb7d23a857a995165"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eocv2/cell_eocv2_P027_1_S01_C05.csv",
+      "sha256": "d41a85dd76edf433a285d1bb6d94ea95be08c75c6498569c1e92a6d6b28a6581"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eisv2/cell_eisv2_P027_1_S01_C05.csv",
+      "sha256": "ddd5ecbf3181d894903028d7591117b02e4c8826d4322fc382f7c70afffb43a5"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_plsv2/cell_plsv2_P027_1_S01_C05.csv",
+      "sha256": "c809446263a50126cf262e2cf5c9bafb85fec07cb92e115640f2cabfd2a5d25d"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eocv2/cell_eocv2_P027_2_S02_C05.csv",
+      "sha256": "4e50c7bd4a1216b3bfd4501613e9856f7fd640f146f54bf9a157800d9b1080fc"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eisv2/cell_eisv2_P027_2_S02_C05.csv",
+      "sha256": "fd2821963010cf625cb0a990584374041e1d6ed0964e8b5621e9d901b7f672be"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_plsv2/cell_plsv2_P027_2_S02_C05.csv",
+      "sha256": "fb63debcbccfec6e3e10ecc02ccb608f0a012a3a032064e6c47a6a685b158439"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eocv2/cell_eocv2_P027_3_S03_C05.csv",
+      "sha256": "11c234cbe3263e294b006768e5c6fc2b8873b659ed4b29576653b1e39e9c4e76"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eisv2/cell_eisv2_P027_3_S03_C05.csv",
+      "sha256": "c5ba4ec81f33c6cf94e137e9f816fb4512d090aae7163d967bb237754dcfe296"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_plsv2/cell_plsv2_P027_3_S03_C05.csv",
+      "sha256": "b757cd93f6151833e9d5b85484f0e031a9a6e69d8059746926ef01c43f944630"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eocv2/cell_eocv2_P028_1_S02_C01.csv",
+      "sha256": "996a8d60cdcc88562578b1d944548cdb38bb80a3b8f97745ca9bff2b4087d195"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eisv2/cell_eisv2_P028_1_S02_C01.csv",
+      "sha256": "f15036446e1bfa826a11134e3cb16312a00f91c1f23b3c5f89ccbd3e4e0177f0"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_plsv2/cell_plsv2_P028_1_S02_C01.csv",
+      "sha256": "5afcce8e6d1f1d23bb8ae968c038d515b0908f6d3939ea65512f249c8b840931"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eocv2/cell_eocv2_P028_2_S03_C01.csv",
+      "sha256": "6c15ec8625ffcbc4b3758b27f1bb9ba496a04fc1055182c966edf6022d5fb59c"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eisv2/cell_eisv2_P028_2_S03_C01.csv",
+      "sha256": "6de2cf6130bc0a04786fdb280160cc74298c75f3c348f3b25dc2842a15823c37"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_plsv2/cell_plsv2_P028_2_S03_C01.csv",
+      "sha256": "2309b185fd034b2baaeab0906aef49bc2c16f8e5b31543f203c9215d8909784f"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eocv2/cell_eocv2_P028_3_S04_C01.csv",
+      "sha256": "397ab4fc2397060d966199645a7d689b7b4f9a22611045fbb1ab11bb1dcc0e03"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eisv2/cell_eisv2_P028_3_S04_C01.csv",
+      "sha256": "a1bdca831b59d1c20d16f52c5ff9a49f3dfd8ad1e2bfce4e814d51bed0bd834b"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_plsv2/cell_plsv2_P028_3_S04_C01.csv",
+      "sha256": "535df30905cc1508cbe0197067089a0e49f2699955dacc8be818019e31eecddf"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eocv2/cell_eocv2_P029_1_S06_C08.csv",
+      "sha256": "a1f02faa3b8ee0a5d0e4cbc51f4c4c2e051b95be93fd55b5f27cbf88a1d68d55"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eisv2/cell_eisv2_P029_1_S06_C08.csv",
+      "sha256": "dda6c66e1dd89bab7737303d7a280d6956ce61af0d7fa3a0fcc00702c844eb0e"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_plsv2/cell_plsv2_P029_1_S06_C08.csv",
+      "sha256": "430fd2a67d00db6025391ff13ab5d58b65190beaeabe4b0662bd1fbe49897f0e"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eocv2/cell_eocv2_P029_2_S08_C07.csv",
+      "sha256": "5bdd3812415d037d5e5f7c494bbe4f4b12c6de9c8f74b8fca35b6cd59d09fa6c"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eisv2/cell_eisv2_P029_2_S08_C07.csv",
+      "sha256": "35a3ea1e235c99839c5e9d7f7f20ccc6dd8168a77d8facee4f6f49bede068cb2"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_plsv2/cell_plsv2_P029_2_S08_C07.csv",
+      "sha256": "d8045c1c21deb34b5396e819e79a28dc17ab08bb397782136e9e961d2e8a24fa"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eocv2/cell_eocv2_P029_3_S09_C07.csv",
+      "sha256": "7b8b211d8a856f2c1ff03ac11cb8f4dd138fcebe8fb31b7b3da7dd386565fb80"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eisv2/cell_eisv2_P029_3_S09_C07.csv",
+      "sha256": "be9a3f23d4af035857a88b598e593b6c0e618d329d4cfaa7c542fc7248963da3"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_plsv2/cell_plsv2_P029_3_S09_C07.csv",
+      "sha256": "851a5ac7be61b3a64505d7fc21ff019a567cbabeaa201f7f9f65944325f80f8a"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eocv2/cell_eocv2_P030_1_S06_C06.csv",
+      "sha256": "ea90a3596349966a189fc332af94a13eebd29c03ac6bc02f00f4c2ea58349974"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eisv2/cell_eisv2_P030_1_S06_C06.csv",
+      "sha256": "d7ec666027e6f02ab65d7695a45814741719dca5434267fef261c1d2cd18139e"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_plsv2/cell_plsv2_P030_1_S06_C06.csv",
+      "sha256": "38566d79bc074b07a1d7a81045925a34bbbbcac7d421715d426dc9ba513ea2e5"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eocv2/cell_eocv2_P030_2_S08_C05.csv",
+      "sha256": "b326822cd46920ad5dcb0dcfe7c4d63620722ff3fc735258f7db7741410790ef"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eisv2/cell_eisv2_P030_2_S08_C05.csv",
+      "sha256": "b045bf2bafc541ebf7b2bc5c652de9a950a2b2482ac1ec6a0a04eac01528f2a9"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_plsv2/cell_plsv2_P030_2_S08_C05.csv",
+      "sha256": "ea068a5e68e45c21f8566bfff9dbd6f871351226a0f78ac1881ae6bf8a83fe90"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eocv2/cell_eocv2_P030_3_S09_C05.csv",
+      "sha256": "3ffbe290270f0366dbd764960624c2b83a2af3ac3e9f1aaf4f2cc1ca0184d2c7"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eisv2/cell_eisv2_P030_3_S09_C05.csv",
+      "sha256": "6f71b46cd04ee29a6c1b0395a015500e9d0218ef3817f0c0a88ce0ccb1441001"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_plsv2/cell_plsv2_P030_3_S09_C05.csv",
+      "sha256": "2ab02be8ab3d04190eef1f2399f3ffa58ee6d463e27cc945b6f7ecb654e98e8f"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eocv2/cell_eocv2_P031_1_S06_C04.csv",
+      "sha256": "967c7e4debbcf616d739d021d150b92b655451e43285cd6fe3c3e906f3978714"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eisv2/cell_eisv2_P031_1_S06_C04.csv",
+      "sha256": "cd18bee79943aa4f8557cfd45481fed596c983c3c7d2cfd1cba03bb7f02b57ad"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_plsv2/cell_plsv2_P031_1_S06_C04.csv",
+      "sha256": "abb2987cc7bbb28469e73c487b6340d617ee48c0de8a6bdf449d4abae9480e9f"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eocv2/cell_eocv2_P031_2_S07_C04.csv",
+      "sha256": "86f6fa74b2426b6cd50ff5e4c514d01d5c3e954efb5c3c26c87b5789d9f661a3"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eisv2/cell_eisv2_P031_2_S07_C04.csv",
+      "sha256": "bd8ecd9b61267ca2fb06f7520607d8f7bfcb5681523aa3a23ed00b6ec35d5cd9"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_plsv2/cell_plsv2_P031_2_S07_C04.csv",
+      "sha256": "23c95bffb145d76bbcaca10adec2a789322861002bed1bf27021f1f6a87a93bf"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eocv2/cell_eocv2_P031_3_S09_C03.csv",
+      "sha256": "c5da7295cb10a5dc434b8454ba5e7cc4ad97c04498c89aa7e929ba7cbd6ba2f7"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eisv2/cell_eisv2_P031_3_S09_C03.csv",
+      "sha256": "8bed7ed59c39385859a63982e514b460536ff4741074aebe82c1768decb67259"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_plsv2/cell_plsv2_P031_3_S09_C03.csv",
+      "sha256": "2423788414d500f70012f008abea37ebcadac71c95190e3ec6ae5bdadfe764bb"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eocv2/cell_eocv2_P032_1_S06_C00.csv",
+      "sha256": "a853c4bf6af17b21aae7af57482aca84d5a23318f47a6265f50ac95b0138d83f"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eisv2/cell_eisv2_P032_1_S06_C00.csv",
+      "sha256": "518c39c293435a424cdd5d2b29b50e4c4a31c8e5c70e8a875c61b561661e9288"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_plsv2/cell_plsv2_P032_1_S06_C00.csv",
+      "sha256": "90ffe2224ba48c3c2abdbbc0e958c5abcc62aaa430e65bb9dfd8bd23271b999f"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eocv2/cell_eocv2_P032_2_S07_C00.csv",
+      "sha256": "2583d0186817e97da0f4a5106a8e859808e5f0bdac4793fa2e0a4eab5c82667f"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eisv2/cell_eisv2_P032_2_S07_C00.csv",
+      "sha256": "ba4a1afc53f0c1166bdbc97de940ebf99c5a5ed07db7946bad1a5b66316719f4"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_plsv2/cell_plsv2_P032_2_S07_C00.csv",
+      "sha256": "74fa3063da06239318d26453d287bad856546f031d6a11aa08286cad2cd928cd"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eocv2/cell_eocv2_P032_3_S08_C00.csv",
+      "sha256": "5e66f52ab7e3f7ae76d9b6648b7a0d7b1b5e15d58decdb4dac83ab08db30a502"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eisv2/cell_eisv2_P032_3_S08_C00.csv",
+      "sha256": "432a167eb8de00c488e5e4aff282c1bf4d08ecc741a8b555c52265afe9abe0e2"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_plsv2/cell_plsv2_P032_3_S08_C00.csv",
+      "sha256": "b163c3278e4562d0f1e64502834a0a56e2ce3385280281692b2f2178a884e269"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eocv2/cell_eocv2_P033_1_S07_C08.csv",
+      "sha256": "e6044153747ee514bea68ad3e6f00a10f30a5e3aba83074886afd84626dab218"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eisv2/cell_eisv2_P033_1_S07_C08.csv",
+      "sha256": "b49f57fe9a4cdba0adf94f4c539e4d9f89e6e84fd839b243390cc9f55bc15d85"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_plsv2/cell_plsv2_P033_1_S07_C08.csv",
+      "sha256": "aaa2917492db178ada797a72e7ce14167caa1543da80f509184b88fd9dacd68f"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eocv2/cell_eocv2_P033_2_S08_C08.csv",
+      "sha256": "629bbe9ed8ee559e8b928af78e9b863d00f5718f2121d6fcd13f5d73fa870e40"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eisv2/cell_eisv2_P033_2_S08_C08.csv",
+      "sha256": "c76ac91b4567abe7655757d139b41dd02faca8149d5cf19c93eb9c8adda93045"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_plsv2/cell_plsv2_P033_2_S08_C08.csv",
+      "sha256": "bf52ef5c569a5bf3a1ddb188479b7c475a0b5eb28c3a5fc58a91de54bd86a28c"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eocv2/cell_eocv2_P033_3_S09_C08.csv",
+      "sha256": "d431d3a359579b0d2e9cc867a2227f2c29dbe06ddbdf95bd8506400090c6ad8c"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eisv2/cell_eisv2_P033_3_S09_C08.csv",
+      "sha256": "e9373b599ea02ae6c2bab8145f05c6b70e2996f099c489b5703767e921b09a8d"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_plsv2/cell_plsv2_P033_3_S09_C08.csv",
+      "sha256": "2cd413ec4564890dd89d533e3bda59f6696b84af1b6f590eac0605c108475e59"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eocv2/cell_eocv2_P034_1_S07_C06.csv",
+      "sha256": "d5da4baba140f7f109534e65758ebb14412deba45dffba55abe28116ca494ef4"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eisv2/cell_eisv2_P034_1_S07_C06.csv",
+      "sha256": "949d1647daa415c7de7e0b3ace6581f8d51e3e4ec582bcd7ca8cc7d0871258e1"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_plsv2/cell_plsv2_P034_1_S07_C06.csv",
+      "sha256": "ff4758d27fe7e14cf55601d35a59b7c4771bbfd32e8792782924dcbf5ec82d70"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eocv2/cell_eocv2_P034_2_S08_C06.csv",
+      "sha256": "44e7aed23b7a9b8fb936f61998bc214f411d72efe5170a8b5d4cfd0252819836"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eisv2/cell_eisv2_P034_2_S08_C06.csv",
+      "sha256": "4c418e6ce5d5cec066ad525bc94ea7a9f957a688edc1812701c47c7829c5dbdb"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_plsv2/cell_plsv2_P034_2_S08_C06.csv",
+      "sha256": "ec23ac0f88b4baeee1b05d7372ba1d5ab0827faa3145b7b468b199471db603d7"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eocv2/cell_eocv2_P034_3_S09_C06.csv",
+      "sha256": "d0e818b2b278e7f3d1932d526d5a055376a786ad045addedc825687c3fd92b4e"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eisv2/cell_eisv2_P034_3_S09_C06.csv",
+      "sha256": "f8a0e7c2bdfc6279ef0aa67bbf54cf4b9761368cb6b7266e5e1defb85b861057"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_plsv2/cell_plsv2_P034_3_S09_C06.csv",
+      "sha256": "129b6ac8f46d76172b0bf0e11b94b752a5e1c7b369dd8b2d7d6e9ed3a8e70065"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eocv2/cell_eocv2_P035_1_S08_C04.csv",
+      "sha256": "1c2f032b1b545aa59c46383184f80125afba98c9a2fe0f1ad51b4dfcb97c7b1a"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eisv2/cell_eisv2_P035_1_S08_C04.csv",
+      "sha256": "a891ee24bf66d2c0166526fcc5bfa7264dbab3d0c59e8b8401a8f7ccb8e64e1f"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_plsv2/cell_plsv2_P035_1_S08_C04.csv",
+      "sha256": "742e50a0cb18fe95f043403becedd406888557f8b8d999ee4dbff63fa5e71bd6"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eocv2/cell_eocv2_P035_2_S09_C04.csv",
+      "sha256": "ff981bd3786d99f04540e929bf7760db121df98c079439588cef7559d15bf29d"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eisv2/cell_eisv2_P035_2_S09_C04.csv",
+      "sha256": "53a246d5b3aa2e937cc9575c8ac3d8107aac7bd6c7e540803b7b8203cff03396"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_plsv2/cell_plsv2_P035_2_S09_C04.csv",
+      "sha256": "39546559020cd91720e22fd1d32239ce2153cf57638f9cb9d285d854ef31d3b9"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eocv2/cell_eocv2_P035_3_S10_C02.csv",
+      "sha256": "ea366d3d4257be288bfbff837738bdb5fb9416143e283f6b31e04d317f7227bc"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eisv2/cell_eisv2_P035_3_S10_C02.csv",
+      "sha256": "1ef0fbee0a9dba9a890d69ace6dcd362874005116ea808aafbbe2daea908ce3a"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_plsv2/cell_plsv2_P035_3_S10_C02.csv",
+      "sha256": "d71a3a560b339ae23eb813658df9be22ea8804d75b11dd24fa6b82897dcc19a6"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eocv2/cell_eocv2_P036_1_S05_C09.csv",
+      "sha256": "c8b1d1d5512528c512fc573e623bd37ef47a0b455cf95af9fea5a299cc62126b"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eisv2/cell_eisv2_P036_1_S05_C09.csv",
+      "sha256": "5b02e161ddca8166757bdb0d56a34155069c39d5d41882830f7a1da1f757a8b9"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_plsv2/cell_plsv2_P036_1_S05_C09.csv",
+      "sha256": "5ed0f81312910b6dc808c2fab2185e10770b826b56069584064625f9cfecae72"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eocv2/cell_eocv2_P036_2_S09_C00.csv",
+      "sha256": "d3485dbdccf5c50c9a3faacd3167169803735d906437709e94009b8b677a95ad"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eisv2/cell_eisv2_P036_2_S09_C00.csv",
+      "sha256": "5181385773ef17af1f4f5cb6ae1fca465aa5d70245ef6b9cca1e8260c2d715f4"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_plsv2/cell_plsv2_P036_2_S09_C00.csv",
+      "sha256": "c9aa99cc705462a6f37e0600ccc3f36f8e9d534c949f024aa432e225b44dc32d"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eocv2/cell_eocv2_P036_3_S10_C00.csv",
+      "sha256": "2d33e745e79921c101ce7e286368454ef5a73fa2afe3ec5c950e876b33561926"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eisv2/cell_eisv2_P036_3_S10_C00.csv",
+      "sha256": "b16ead8490aec49cb9a84d3e3dd20ae0b467ebe88c3a32e518af66524757e365"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_plsv2/cell_plsv2_P036_3_S10_C00.csv",
+      "sha256": "a6477a252036335a0ff42b8aa87f1b3d1e3427f04dadc3e4dd649ca27bd63dec"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eocv2/cell_eocv2_P037_1_S05_C11.csv",
+      "sha256": "b0d761d0154eef21470e34ecab7b594b746ad33e63239fbe286173af375a2dd0"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eisv2/cell_eisv2_P037_1_S05_C11.csv",
+      "sha256": "9247bb9ebd2a968c2cb012e3b2f7fd26802c80ca58f82e06210a07392091356d"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_plsv2/cell_plsv2_P037_1_S05_C11.csv",
+      "sha256": "f62193ef7d985cc6af0614608950c1b336ac3aeecde4c9b9c41db14dc5636a4e"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eocv2/cell_eocv2_P037_2_S06_C09.csv",
+      "sha256": "f3628acd79f2cd2ae313440e217a9f470910ea9e89b522eacdda6a0335260ac2"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eisv2/cell_eisv2_P037_2_S06_C09.csv",
+      "sha256": "094d2e4cf534525130e8a68645ec45cd479aa6cf6b60da0f5b67fb4a78187f84"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_plsv2/cell_plsv2_P037_2_S06_C09.csv",
+      "sha256": "656f4fbe257940aab9b37dbd61787cdd149284c88c32ff56b0c939ade18fb159"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eocv2/cell_eocv2_P037_3_S10_C04.csv",
+      "sha256": "39d5298046c8dd8c34c18442d112a961912dcc220f28124ad408f12574bce082"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eisv2/cell_eisv2_P037_3_S10_C04.csv",
+      "sha256": "b6a2b0fd7d50300ae1ff23755f25e68fcdc7a1da6521d7ab6f5aef5621190f86"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_plsv2/cell_plsv2_P037_3_S10_C04.csv",
+      "sha256": "29e42916ee339ec2043b8e0e533e6fdbc5e4975f3b1da6c5cb45515409a6031e"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eocv2/cell_eocv2_P038_1_S06_C07.csv",
+      "sha256": "9ddb780ab0a5a3fe29091871022969a8b85471665864c698eb353c43fe1762f6"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eisv2/cell_eisv2_P038_1_S06_C07.csv",
+      "sha256": "2a4893b4b9d1903497bf21c7ed7dcfd91c3cac6014646830c1b5436cb8bf9c1c"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_plsv2/cell_plsv2_P038_1_S06_C07.csv",
+      "sha256": "553ee7f3f5eb5f46a54f10baab724732250f2c851461f662c5695332a31c8333"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eocv2/cell_eocv2_P038_2_S07_C07.csv",
+      "sha256": "f3ab53bf5d1446e110a8488d384e6e7dca79f492b68d2a9c8a325bdf790c02ab"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eisv2/cell_eisv2_P038_2_S07_C07.csv",
+      "sha256": "51ce7e5f3ee51d336e4828aa9b7d913feafd77780e95f12998b284d7430f8bd2"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_plsv2/cell_plsv2_P038_2_S07_C07.csv",
+      "sha256": "964968eaf97a96d14e5cd45a5fd6a449d93be752d8ff5650f19e5d07a55e3838"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eocv2/cell_eocv2_P038_3_S10_C03.csv",
+      "sha256": "1ef4ea2ca883db59bcc55c90529819f7cb382ae8c602a8bebaf092ad0b4e4e70"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eisv2/cell_eisv2_P038_3_S10_C03.csv",
+      "sha256": "6d3361db4873534a3ee94a0cb50317d1b596245c480a7aa703ea70d57b48feea"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_plsv2/cell_plsv2_P038_3_S10_C03.csv",
+      "sha256": "b20d0527803babbd7ccf2e90e9a215068a4b7401050f749602a4cdda9d42b5fb"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eocv2/cell_eocv2_P039_1_S05_C10.csv",
+      "sha256": "40618fd21dadbd7a7359ca66afb00459f0dd0ff732c45665f91f5130b7964b45"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eisv2/cell_eisv2_P039_1_S05_C10.csv",
+      "sha256": "5d2daa8a54ddf099cc8e479750bd1e2ba30b3a81dad9e6907c0364bc21714f0f"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_plsv2/cell_plsv2_P039_1_S05_C10.csv",
+      "sha256": "b5b20eb14333431086c13ff7c01d595c30a15ece1078ef334698ecc4640dcfe1"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eocv2/cell_eocv2_P039_2_S06_C05.csv",
+      "sha256": "658aecd9fe8d4e4c0f8d32532293e4b01e04959311eb7f4c34c1abbf9d6b5bb4"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eisv2/cell_eisv2_P039_2_S06_C05.csv",
+      "sha256": "6be1e7f6592d4b217045679e94576d05f862d3f044c67ce6b8b8bf9e75bade73"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_plsv2/cell_plsv2_P039_2_S06_C05.csv",
+      "sha256": "2c5136cfa40cdfefcfa23662f8c1a9b8982f230dc9acfe71ff7d4072b6681c9b"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eocv2/cell_eocv2_P039_3_S07_C05.csv",
+      "sha256": "328a20c78e82fcb81392e28afa010bb7f8c5018778fa56a42edc5e73602c74b5"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eisv2/cell_eisv2_P039_3_S07_C05.csv",
+      "sha256": "9c90679fe607d089593fc20b7f25aac20779f7b94d6ab98d6d75ddcd4183be8b"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_plsv2/cell_plsv2_P039_3_S07_C05.csv",
+      "sha256": "e8b999155d53b679dd37b58b3d28fcc7218b06aa21eb172ccb881bc3c5f1d7be"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eocv2/cell_eocv2_P040_1_S06_C01.csv",
+      "sha256": "868ffb2b3bdd8f56aef8b3113d0f88ed4c83865af307b1e1718fe57559672f42"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eisv2/cell_eisv2_P040_1_S06_C01.csv",
+      "sha256": "68625f86ea0ba5e0eb317f70e55dc4d3b99ba810f096f5091264081c1e138008"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_plsv2/cell_plsv2_P040_1_S06_C01.csv",
+      "sha256": "0bc77e60a0274945e2c7d20ee05828a4b7a9519174d2a26d4786f1e1a16c2e10"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eocv2/cell_eocv2_P040_2_S07_C01.csv",
+      "sha256": "bd578ce35c066b9784da4a4bb081432c032f664566cf8957bf676a95b2aa12b2"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eisv2/cell_eisv2_P040_2_S07_C01.csv",
+      "sha256": "2e9c29ba854305c5586c0f435558b25fc05b82405bab70a2e7d20d20c5bacc4c"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_plsv2/cell_plsv2_P040_2_S07_C01.csv",
+      "sha256": "11ed02eb054161f21f0a09cd094ab0d132bff32fd10a5c296a8d64caa434514c"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eocv2/cell_eocv2_P040_3_S08_C01.csv",
+      "sha256": "545b4603c17f0c5b1e9067023edf349ca11039c72ff3a0f0257f1318f14349b3"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eisv2/cell_eisv2_P040_3_S08_C01.csv",
+      "sha256": "2c39c0291da9a7fc6271bbae208981c67db8252ac78baf116bcb9501ee1d14c0"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_plsv2/cell_plsv2_P040_3_S08_C01.csv",
+      "sha256": "893332a5bc3faf0a90129056e8404883b72adccb4dd39ad1107de8e5e710ec60"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eocv2/cell_eocv2_P041_1_S11_C08.csv",
+      "sha256": "7593f83ec20fd6e8652ff97de448a5fa19db2668bc9fae2cb1ed15fcf68b2382"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eisv2/cell_eisv2_P041_1_S11_C08.csv",
+      "sha256": "d7d72451000667eb1b8d34c98afef814dea25e8e0cb867a320f90c898a96f654"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_plsv2/cell_plsv2_P041_1_S11_C08.csv",
+      "sha256": "96be6408d21ada5faeae0781335e8e6c4f08c54579b529af2ae3c27b452f6ee8"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eocv2/cell_eocv2_P041_2_S13_C07.csv",
+      "sha256": "7edae9ce6b1cf8ad5ea9e4e8e6ac9b3149b5edd2f8405fe358e9421e1e841d89"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eisv2/cell_eisv2_P041_2_S13_C07.csv",
+      "sha256": "7c672e9e9d76347d401e0c165d0d1e3c0af0e8d1916a3ac43ee34a099e769901"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_plsv2/cell_plsv2_P041_2_S13_C07.csv",
+      "sha256": "f8a3dd0bb5e8c92360557b73e6971e22806fbec2b51a75aee21aebb72551ff86"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eocv2/cell_eocv2_P041_3_S14_C07.csv",
+      "sha256": "857f91d046ad1497484fd200ab78bae807d8ccc6e894f33649672b0cf9814805"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eisv2/cell_eisv2_P041_3_S14_C07.csv",
+      "sha256": "bbe452be61d70bfe5f1fe1d223287484aec1c2d27af5e4768b6ca403f34cd164"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_plsv2/cell_plsv2_P041_3_S14_C07.csv",
+      "sha256": "617341bb91c47a3f9b8df5bbf365549b12dd36b87cef32982b46a8b53e0f62fe"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eocv2/cell_eocv2_P042_1_S11_C06.csv",
+      "sha256": "57cef9b1c6cb79772acf5e7a4b6f9fd707fbcd7a9a6b6f56061392334a24f77f"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eisv2/cell_eisv2_P042_1_S11_C06.csv",
+      "sha256": "98bc4c02e138602054b232666df355216ee820e964d5d3c5377fc7bfdc9cde8d"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_plsv2/cell_plsv2_P042_1_S11_C06.csv",
+      "sha256": "2bd76617675e1f4e585cc60f457193243616aad12364a93be9ed4dce6a44325f"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eocv2/cell_eocv2_P042_2_S13_C05.csv",
+      "sha256": "a918b6876b25cf7ddc7c4e1e2e47a6129a0e8b251bcf12ff694a4a2f62bddfa2"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eisv2/cell_eisv2_P042_2_S13_C05.csv",
+      "sha256": "097f6cc0bfef0431858d80baeebfaefa6fe14e5ee55033c1b94cd209cc397b36"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_plsv2/cell_plsv2_P042_2_S13_C05.csv",
+      "sha256": "b7feb1acf865ed00c6fc909e076cc1fe19007162381e97b00dcc881112be7287"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eocv2/cell_eocv2_P042_3_S14_C05.csv",
+      "sha256": "35a5b38543b23c220d686566b703c2bd4448e0c9cef918bc9d54d3243adda446"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eisv2/cell_eisv2_P042_3_S14_C05.csv",
+      "sha256": "78f9474b92eb8434ebe3c62421a9e6d1557438248b6670049e3bf815489f43af"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_plsv2/cell_plsv2_P042_3_S14_C05.csv",
+      "sha256": "b4164d6422ae6a0f54a301c1c377f6b7e8393624217c13ee15977a4b3b9c895c"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eocv2/cell_eocv2_P043_1_S11_C04.csv",
+      "sha256": "b9bfb9eb4845c1e0dbc18e7c4d601f9a389ef09d48f25344e370c518b8cf10a9"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eisv2/cell_eisv2_P043_1_S11_C04.csv",
+      "sha256": "0fde55259c49ab81f1dfe2393474d1afe331c718eaea3c7cf9f7c5b76806bc6c"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_plsv2/cell_plsv2_P043_1_S11_C04.csv",
+      "sha256": "9576be5aaa7fc21416fb9699d581a8150433c0ebab200ba34e3729ff13a5e1d2"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eocv2/cell_eocv2_P043_2_S12_C04.csv",
+      "sha256": "a0121b94d9e809801620eb5d7b626e482757f9adaff81b02c6bf15afe51bd37f"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eisv2/cell_eisv2_P043_2_S12_C04.csv",
+      "sha256": "8003f2678b19eb1394a194fc0ad54d62cddf4f6a4ecb5be8958cf4eb202c5452"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_plsv2/cell_plsv2_P043_2_S12_C04.csv",
+      "sha256": "da4c62270a6024ffdfc6534526dbaa073e5bf20aabd6cbbc2490c13f06142bb5"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eocv2/cell_eocv2_P043_3_S14_C03.csv",
+      "sha256": "7c9e80553b21f4bdc1887e4be86a2efc9db7042fd47386574d483dc90c66cbe1"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eisv2/cell_eisv2_P043_3_S14_C03.csv",
+      "sha256": "5cd6a352fffe80bb32cbf15573c92586f2f707e8005d0c38025ed22a1de08b33"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_plsv2/cell_plsv2_P043_3_S14_C03.csv",
+      "sha256": "9c3d2253d86faef4c2dd46cada75e3c772eaeec764e28943fb2af32acdf73b58"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eocv2/cell_eocv2_P044_1_S11_C00.csv",
+      "sha256": "4fcfb62418a891b3a720675aa204d25c0323974864a1f2120b3cc3f63ef110bb"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eisv2/cell_eisv2_P044_1_S11_C00.csv",
+      "sha256": "46b6dc7482e29806c34e21e6ac0162da303b5f82d5c59101df53cc961822fd59"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_plsv2/cell_plsv2_P044_1_S11_C00.csv",
+      "sha256": "207f7aa3794ef9d0773f429919ed1dacc0bd8bea6e18bb61dcd3ed64b7fd9b68"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eocv2/cell_eocv2_P044_2_S12_C00.csv",
+      "sha256": "df3c460a2feaefc6d80c2838575c95af58e921aaa9848d3bdb5da6d28092a80b"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eisv2/cell_eisv2_P044_2_S12_C00.csv",
+      "sha256": "b59961e1e74db923fc3644f22b0259f82970deea07a974f967f93e5079f92a31"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_plsv2/cell_plsv2_P044_2_S12_C00.csv",
+      "sha256": "8f3040f4525bc437e680a4cbeb0326141ed18eaf477dcc68a7858a756cd21147"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eocv2/cell_eocv2_P044_3_S13_C00.csv",
+      "sha256": "59a5989e48e3c2c75a481e58608b446dea84e2faec24088b6f4f9196a7d83464"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eisv2/cell_eisv2_P044_3_S13_C00.csv",
+      "sha256": "1546b86c89999ab4b312c1ea4b7d7f5bcf4bc9b93da6de9abd778536cd2d3b13"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_plsv2/cell_plsv2_P044_3_S13_C00.csv",
+      "sha256": "57d84a7b1d0467c7c2605641e2a883608ac09393d0a1994fdf921eb7992a1b63"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eocv2/cell_eocv2_P045_1_S12_C08.csv",
+      "sha256": "e6ed9da40406077dd97c59a84490d34f4043a0df0b5ddb3fe41f9d39d4a0a826"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eisv2/cell_eisv2_P045_1_S12_C08.csv",
+      "sha256": "99b29f35494f314b4d546b8bba441d68bd78d5360e897d9e22cd1aacc102add3"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_plsv2/cell_plsv2_P045_1_S12_C08.csv",
+      "sha256": "5d26a45373d2bc36c83261fd159017d45d0772373305a73e4a25d8b1b0ea4367"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eocv2/cell_eocv2_P045_2_S13_C08.csv",
+      "sha256": "8fcf9f3b1faa9ebfd020635d415d20407ab8cd229a57ce09db0cf36b50e12116"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eisv2/cell_eisv2_P045_2_S13_C08.csv",
+      "sha256": "1128597d227fd899513e497ce59e075c4f9f49a68e2d1158cb3f3040353238a6"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_plsv2/cell_plsv2_P045_2_S13_C08.csv",
+      "sha256": "0be9c7eafa833b4d2bf02f8f5f18c1a154f24a7c8d1b247b0bc5f66feddb0be3"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eocv2/cell_eocv2_P045_3_S14_C08.csv",
+      "sha256": "fe17337777b46d6a3de46b478b57a233ded4a1096c276e3fe6cbb52af1f77573"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eisv2/cell_eisv2_P045_3_S14_C08.csv",
+      "sha256": "44e47ebeb2f6ed2f70e59fbac46765dbfd8de3b6c60b010837a38c371c990e8d"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_plsv2/cell_plsv2_P045_3_S14_C08.csv",
+      "sha256": "184a2cc1f1ab76cb84a385eb61ac0733f0784dee022a04ba3dd52c6190406d59"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eocv2/cell_eocv2_P046_1_S12_C06.csv",
+      "sha256": "cf10f1d3cef9c446817f936aae4805c7cac9a3e37801a5f4cc3d3127ed431b44"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eisv2/cell_eisv2_P046_1_S12_C06.csv",
+      "sha256": "f01b5c2346378247fe7649bc2a1b82f482de4520b763db8981705ce36c829a26"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_plsv2/cell_plsv2_P046_1_S12_C06.csv",
+      "sha256": "d220b62849d9c781d13328e81070c9b77d535828e282120c09a632bc961d562c"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eocv2/cell_eocv2_P046_2_S13_C06.csv",
+      "sha256": "6c80b7b832634e38dc46dee41d8964ea09f66734a7a4e2d3f89e29f68ccc8898"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eisv2/cell_eisv2_P046_2_S13_C06.csv",
+      "sha256": "8914fa5ea883fed5a17a67e162fdf02e30185bd83086b1a6e4f3c22256fac557"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_plsv2/cell_plsv2_P046_2_S13_C06.csv",
+      "sha256": "2cc2a48b382d3dee9c81675dc9cbf01bd34e336ba175e90eacfecfac64e2666e"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eocv2/cell_eocv2_P046_3_S14_C06.csv",
+      "sha256": "400cadef5efd00062991967421f6384d568977c8d2496b3624747c5663805237"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eisv2/cell_eisv2_P046_3_S14_C06.csv",
+      "sha256": "eea6defa71a160bb87bd2193367573945f4bf08072b103a70d8b7b55df80e6e4"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_plsv2/cell_plsv2_P046_3_S14_C06.csv",
+      "sha256": "cbc9ea0a8ed7ecbbfc794bd734425a26191472465ad8939904f8ef9a42fde3a3"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eocv2/cell_eocv2_P047_1_S13_C04.csv",
+      "sha256": "0338482e0569383eb980a16244e6ef739cda70efbc4152acd1029a13a9407fb0"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eisv2/cell_eisv2_P047_1_S13_C04.csv",
+      "sha256": "303b50e101d15cff5f20a24a12307ec1f94b237023691fc336a29d15226d9b7e"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_plsv2/cell_plsv2_P047_1_S13_C04.csv",
+      "sha256": "29c647bf385584fc0fa54b24c6c05587243e59ad5e9c9ff67647c77a01080d7c"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eocv2/cell_eocv2_P047_2_S14_C04.csv",
+      "sha256": "11ade62afede6313a54d1b6f0356bb808d3d19cba5a31c7ce68a61d3ae396645"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eisv2/cell_eisv2_P047_2_S14_C04.csv",
+      "sha256": "fad2d3b7f82d73093690142f59046fef3b78f868b05f99fb21f2226066421f3a"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_plsv2/cell_plsv2_P047_2_S14_C04.csv",
+      "sha256": "4ad509dfae663aed1fcea4f590a6be1c62a2f3aa54222411f2f2d64dfa84ee87"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eocv2/cell_eocv2_P047_3_S15_C01.csv",
+      "sha256": "483fda55a013a2bb5a2476bffdb02106b4cbf232e289c9bd8e740e6a31bc5330"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eisv2/cell_eisv2_P047_3_S15_C01.csv",
+      "sha256": "5ac053ed9984cfa8e73259392e21ece0cfa142eb0558a219c6d5805e6261a0b9"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_plsv2/cell_plsv2_P047_3_S15_C01.csv",
+      "sha256": "a1a3d79d52acbbe01ac15eaa6b359c102638e87db16bdc54959af50f7de146b7"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eocv2/cell_eocv2_P048_1_S10_C06.csv",
+      "sha256": "5ceca7e5710559bb04eca48062e61305519d2ed5e8f2289b327fd9c5f2ccff1b"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eisv2/cell_eisv2_P048_1_S10_C06.csv",
+      "sha256": "05995245716409309f19c9dd8782260b0f5a40a899187cee119620249605038b"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_plsv2/cell_plsv2_P048_1_S10_C06.csv",
+      "sha256": "29408b9b469041ae93fc9c3973bb12709102970594fa37845e71c603d7a5f998"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eocv2/cell_eocv2_P048_2_S14_C00.csv",
+      "sha256": "f946525a12fcc191559ae0ca40242f2893ccb45ec2101dbfb8a929a469686e5b"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eisv2/cell_eisv2_P048_2_S14_C00.csv",
+      "sha256": "078dd8d9242a8d53c6c768c5560499472f9582495a6fc4d149a4e7e1bfb0cd51"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_plsv2/cell_plsv2_P048_2_S14_C00.csv",
+      "sha256": "e233e9c6862735be3e456bc269b99eafbfa1e7a317673ffe11fdef6ccf0da703"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eocv2/cell_eocv2_P048_3_S15_C00.csv",
+      "sha256": "e17a82e26e8b7670695d0390d5aa2a121f38e55fd632e2659405625402876a23"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eisv2/cell_eisv2_P048_3_S15_C00.csv",
+      "sha256": "e56d9eeaefc8a61f7ab935c07d137ad69acac36cc5eba3c7e99b933b1877b3ba"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_plsv2/cell_plsv2_P048_3_S15_C00.csv",
+      "sha256": "1eab5d570ac7e328d7c1448da488eaf34038a81e9260e566182cb6e4c766034d"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eocv2/cell_eocv2_P049_1_S10_C10.csv",
+      "sha256": "3d58844274f48da62f558bd6e56e2603b142fd92451cebf420cfefb4b615e7ca"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eisv2/cell_eisv2_P049_1_S10_C10.csv",
+      "sha256": "2a016506ef8d34f2a59b02fba9e618f6950849adcb97d74b9e22df95e51351c7"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_plsv2/cell_plsv2_P049_1_S10_C10.csv",
+      "sha256": "756165c54252256cf3fca545bce39a6740d3ec99e186d2f6560bbee2d93934fb"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eocv2/cell_eocv2_P049_2_S11_C09.csv",
+      "sha256": "9d1c311e472b920598874f872059ee7257e902724a208803f6bc2299a6655704"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eisv2/cell_eisv2_P049_2_S11_C09.csv",
+      "sha256": "278b7b3dcde0f5405be56dc022be4e67c248cea69264078a9429d7288f839f61"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_plsv2/cell_plsv2_P049_2_S11_C09.csv",
+      "sha256": "2b6884f0d341f8afaea9506728d06b0229489cc52dcf6b05e0c4dc75bb7768ed"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eocv2/cell_eocv2_P049_3_S15_C02.csv",
+      "sha256": "fefb47816f737a0bee54cd8d85c8701571be011fe6c1ea9593bdd066fefc0eaf"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eisv2/cell_eisv2_P049_3_S15_C02.csv",
+      "sha256": "694d7fd1c4b19af549e48913ec20bc8ee19ca0d556930a95f75468cdfe265cca"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_plsv2/cell_plsv2_P049_3_S15_C02.csv",
+      "sha256": "604d23f02b8597ffb378b8f06c45a26b73ccc5dade3876227727fb50b22062b8"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eocv2/cell_eocv2_P050_1_S10_C09.csv",
+      "sha256": "49654072ca7106258a6761960d6d974f2fdd07be222e09f60114f0c22fa6c53d"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eisv2/cell_eisv2_P050_1_S10_C09.csv",
+      "sha256": "945af88d41788ee498f57e54340a617a5221dd10c784ca0cb33fcb03be0530a3"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_plsv2/cell_plsv2_P050_1_S10_C09.csv",
+      "sha256": "288007a6d7f1368954c797f65201cf2d5f15ae4a2e5942d20aacad04a3c9cfb4"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eocv2/cell_eocv2_P050_2_S11_C07.csv",
+      "sha256": "456236181ac21d19c36d1351556ef66e7d2c081bd3fda6a40f780debb0a4b85c"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eisv2/cell_eisv2_P050_2_S11_C07.csv",
+      "sha256": "fb8789b8f9d1c39d76413a57fecdcf3e3d4868b09e35e4491d026626a7e16bc3"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_plsv2/cell_plsv2_P050_2_S11_C07.csv",
+      "sha256": "d3092274a2a88c23361b26b571465f7338a6ee6f14c179201f1e8a150b763899"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eocv2/cell_eocv2_P050_3_S12_C07.csv",
+      "sha256": "f3960f20206d854861429ec588c011706eff7d1b9b7fda604cc16246ab4e3526"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eisv2/cell_eisv2_P050_3_S12_C07.csv",
+      "sha256": "1c4171728b9f0338385c673d40e766c09baa3cb0c3388aa813e44713955f2171"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_plsv2/cell_plsv2_P050_3_S12_C07.csv",
+      "sha256": "fe27554017395a4196db84a29d02a61c75243403c1c7869450d92c4a9e5caae5"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eocv2/cell_eocv2_P051_1_S10_C08.csv",
+      "sha256": "3a7d4798ab0c65ca67715f3ee5402f3057ce7cded5c99873efca0a9272f66e8e"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eisv2/cell_eisv2_P051_1_S10_C08.csv",
+      "sha256": "8ebc04bfa273a9e12dbd86d53c6165f4f5ad490bceef2e43512470da01ad07ba"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_plsv2/cell_plsv2_P051_1_S10_C08.csv",
+      "sha256": "694bf81ee66b7d6fb85a20271752b9d64c006a5c95f1a604dc682a85dcf71a6d"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eocv2/cell_eocv2_P051_2_S11_C05.csv",
+      "sha256": "f88d4765aa4e1bd121ef906c0d30074dba35a73fb8a3d20f3bfb9e9cae27606e"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eisv2/cell_eisv2_P051_2_S11_C05.csv",
+      "sha256": "f476a132cc20e4187933a7a8d754e526fd016e560042bc3b4aa668b6b76fe463"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_plsv2/cell_plsv2_P051_2_S11_C05.csv",
+      "sha256": "1c85e38eead2810d42cd455842efb8dd320a16d82ba99737cb0a3ab0d320c1d4"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eocv2/cell_eocv2_P051_3_S12_C05.csv",
+      "sha256": "1fc9228ea63c66148c0dec16baf9b11d9824d5a236580c2a34ebf36fbec3795f"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eisv2/cell_eisv2_P051_3_S12_C05.csv",
+      "sha256": "a852a20754f2d2cdc2819d51ae6415ac8a70cf64a520d262e5e528f65f716245"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_plsv2/cell_plsv2_P051_3_S12_C05.csv",
+      "sha256": "391a8faf25e83a4a03b504e671af125fe492f044c6b79bf0c37913c3fe0deea9"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eocv2/cell_eocv2_P052_1_S11_C01.csv",
+      "sha256": "05fecbfc77b1a9ed4a8bdc7bcccb7506476da825f431cbce5a9404a417e076a6"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eisv2/cell_eisv2_P052_1_S11_C01.csv",
+      "sha256": "9d8ee00408b5021b2acad19f08a6a4c36cf6c5d733e9cfe34f8cebe9fc36e00f"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_plsv2/cell_plsv2_P052_1_S11_C01.csv",
+      "sha256": "eed555bd916191fe07656b94c45d3a087c23e79a59587764f48bdf8fa907d40f"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eocv2/cell_eocv2_P052_2_S12_C01.csv",
+      "sha256": "4f5227d03a21f187bdfc618b43b1cd6192d96c4ba1d5da482e6c9b47a586ee66"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eisv2/cell_eisv2_P052_2_S12_C01.csv",
+      "sha256": "5e0f7cd4bf99db1f0a0ffc7a363defcbcfcefe03684e6b62a521c2640d4cd426"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_plsv2/cell_plsv2_P052_2_S12_C01.csv",
+      "sha256": "01af58de0bce87d88df475f58c3a63988bdaa7fb12206b60d47c228eb0efbe2b"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eocv2/cell_eocv2_P052_3_S13_C01.csv",
+      "sha256": "cc2d5f37d915f8aaf1e8e3c376d369a429ab818445ffd5772c931e81639a5872"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eisv2/cell_eisv2_P052_3_S13_C01.csv",
+      "sha256": "240e251d8a14c74892f72a4cf4afce48f62ef61dcd7151c4fc6fc00fe993d1c9"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_plsv2/cell_plsv2_P052_3_S13_C01.csv",
+      "sha256": "30cd986b38964f60b3e14b01ccaf1056e026d43e0847e04946d1da860baddf5e"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eocv2/cell_eocv2_P053_1_S15_C08.csv",
+      "sha256": "ec7839374f30e21e0c2c8bda36979d373504da30ffb2ecaca0689396c1f85beb"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eisv2/cell_eisv2_P053_1_S15_C08.csv",
+      "sha256": "a3e41fa2a8ff239b4f00b294dfc7003b96edee836456c24ecd6fccd23f9643ca"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_plsv2/cell_plsv2_P053_1_S15_C08.csv",
+      "sha256": "9ea630bc15abb3cf506253d559a562efed2a082eee5c3b05ac4abf920a0466bd"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eocv2/cell_eocv2_P053_2_S16_C08.csv",
+      "sha256": "dffac219d4f6c8ee82fb2bf31c74312b4f3798de165640be58456598993cd81c"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eisv2/cell_eisv2_P053_2_S16_C08.csv",
+      "sha256": "ac4de9ce62e28ef58f212f45d9f5dbb0d2dad8a9ebf5c2b38582385e84208f63"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_plsv2/cell_plsv2_P053_2_S16_C08.csv",
+      "sha256": "f801553e03c86d7fe53bb45180b2bc0d9f90ac3c5e2ef44cdc645e77e3ef33e2"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eocv2/cell_eocv2_P053_3_S19_C07.csv",
+      "sha256": "13ef676e2b4cea3ecbd31c3f6ddc449f4cbbd192d4170b3c9da101e56a60fd22"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eisv2/cell_eisv2_P053_3_S19_C07.csv",
+      "sha256": "0c8d70c5eba6c5111f05ab8c450e1a60711039729e030f79d3e512263e87c6ba"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_plsv2/cell_plsv2_P053_3_S19_C07.csv",
+      "sha256": "21e9c6c4a9963425db99d60ab9462c1e7dff7c6f6dc4c14303cac356f7d96ce7"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eocv2/cell_eocv2_P054_1_S16_C06.csv",
+      "sha256": "7282885caf6dc0708020da37f3388bf437a643745295e8655bc4cf2df45016bd"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eisv2/cell_eisv2_P054_1_S16_C06.csv",
+      "sha256": "ae46b6657c902a3af4e37ff11a4816045184c3f91756def67d4a37f11d0d707d"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_plsv2/cell_plsv2_P054_1_S16_C06.csv",
+      "sha256": "da41572a061c3d331aa35f5c59712e1a2cee2efa1a0dcef22ec5a09d0d9350d9"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eocv2/cell_eocv2_P054_2_S17_C06.csv",
+      "sha256": "942376e3196f0605719c8fd31639965cd44634d075c04223bc1af5a825ecf942"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eisv2/cell_eisv2_P054_2_S17_C06.csv",
+      "sha256": "2f84041769f4d4863f2c1717d2e97921627d934159caa414daffb1c1d078cc18"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_plsv2/cell_plsv2_P054_2_S17_C06.csv",
+      "sha256": "94995d7250e00d66bbe821002441fd14c5e8051d2c7a54a0aaa1429434d0bd40"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eocv2/cell_eocv2_P054_3_S19_C05.csv",
+      "sha256": "d57896b00ab87eace9bd6a58bab7d634e219ba6418a44a2a21436113e2c76eba"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eisv2/cell_eisv2_P054_3_S19_C05.csv",
+      "sha256": "cf4af1518b0a357f1216c1454dcdf08fe4a7a8fc89c6647b28e02ab1388c4a6e"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_plsv2/cell_plsv2_P054_3_S19_C05.csv",
+      "sha256": "9bbf32f98a0f7ac137e0888ea6338db6fd2c3b4892a44a99be688368a805c017"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eocv2/cell_eocv2_P055_1_S15_C05.csv",
+      "sha256": "44ff139387ca0dd4e75f3672a010fa77fea065cd1ce3738c901d42b2caa2441c"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eisv2/cell_eisv2_P055_1_S15_C05.csv",
+      "sha256": "542e9f316c77768e29117346b5786c5ff71471735ed72a2e8bc361737b539082"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_plsv2/cell_plsv2_P055_1_S15_C05.csv",
+      "sha256": "dd5251269ecfb1bb505c9ddc4d786543de685a36629e9de16c87f9c437487448"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eocv2/cell_eocv2_P055_2_S16_C04.csv",
+      "sha256": "87cea59934bac5850fc7c5f6e3e7adf6f7e0b821f09d77f4cd17a02c31be9652"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eisv2/cell_eisv2_P055_2_S16_C04.csv",
+      "sha256": "0075447b0d7afe65ea48dc38b927be31d6823d72f942bbbaebab923287da0e24"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_plsv2/cell_plsv2_P055_2_S16_C04.csv",
+      "sha256": "b76a0b13ba42241a7422fbb544b3bef0ea576d5398c180858eea2ab509d6735a"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eocv2/cell_eocv2_P055_3_S17_C04.csv",
+      "sha256": "61c8e872d74b38eb9cb3461cf57f3c7d51d1607c3d93ff542b47b958b7c750db"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eisv2/cell_eisv2_P055_3_S17_C04.csv",
+      "sha256": "2fe48ee2a02fa54ec956f9d621d0018e0f617f90125c80e42b9dd3d380f86406"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_plsv2/cell_plsv2_P055_3_S17_C04.csv",
+      "sha256": "2fc5671de926ec435cbde0669b6b4efd50761338eefc643817f85b350c99de2a"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eocv2/cell_eocv2_P056_1_S16_C00.csv",
+      "sha256": "801605244281a2d1b63ede8060a8a5dd16a47de10c3be6af6d164bff02102b90"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eisv2/cell_eisv2_P056_1_S16_C00.csv",
+      "sha256": "6d912842f36ea3f44e06e953cda9bd3dac000ca83c7dfc023fd124e0b34ef64b"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_plsv2/cell_plsv2_P056_1_S16_C00.csv",
+      "sha256": "a4ff38d7d3584efb5d0856c09e1c4bf8c78fab55f7b0801256a249e9cdcec2f7"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eocv2/cell_eocv2_P056_2_S17_C00.csv",
+      "sha256": "0e3d2bbee1777223987f011f4c0a785cd7cbe56ae8739dec0239ac1bd88ca1b6"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eisv2/cell_eisv2_P056_2_S17_C00.csv",
+      "sha256": "9abf4992bbc01a149b1e6a61a669cd6a2f531779bc7155f6e7b31049a7f12b67"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_plsv2/cell_plsv2_P056_2_S17_C00.csv",
+      "sha256": "a55ab27d4ff708a0129e0d3b10e75ab44971b6f06e62d6b5fac9ae6e5994737b"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eocv2/cell_eocv2_P056_3_S18_C00.csv",
+      "sha256": "979b6372ae6d2b0f218e4a2240fac6b0e5a12b5260af726ce90b2230001bef24"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eisv2/cell_eisv2_P056_3_S18_C00.csv",
+      "sha256": "49d2b79f5c0dc01546791604ad61cef9b68b28db06ecdb5e2b29b23f2647d2e3"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_plsv2/cell_plsv2_P056_3_S18_C00.csv",
+      "sha256": "be42b64ab224d607a454f95ea883d17e6a1a2da36eea57144420d3534b0c993c"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eocv2/cell_eocv2_P057_1_S17_C08.csv",
+      "sha256": "fca46d04e9a67c6f43613dc104dbbb40cb188b56d2e0f6011588d124bccaf701"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eisv2/cell_eisv2_P057_1_S17_C08.csv",
+      "sha256": "3328604dd59a6f214f0130729b8a6420db0da73fdb0498db3b606f1dfb7e4caf"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_plsv2/cell_plsv2_P057_1_S17_C08.csv",
+      "sha256": "f93abfb7662495e27640140e140a995b77c7db7da8c9255667df64126fdc0929"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eocv2/cell_eocv2_P057_2_S18_C08.csv",
+      "sha256": "07abf7f2eda6688f56f0dc637bc5f471bc56cb32a86f8937f9e1ade718dd0d7a"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eisv2/cell_eisv2_P057_2_S18_C08.csv",
+      "sha256": "2b7ff44d0c803849a97a98a377931470626d8ccc937c612c3bb93cd72754cb17"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_plsv2/cell_plsv2_P057_2_S18_C08.csv",
+      "sha256": "2528d7782cdc5a3ff20e6708297943038fc1769c70482b0c1bc756e057da34e7"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eocv2/cell_eocv2_P057_3_S19_C08.csv",
+      "sha256": "24360e41c77f7f51a82937b09126a260549ad70006125ea755deaeab27bae039"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eisv2/cell_eisv2_P057_3_S19_C08.csv",
+      "sha256": "2164a8d9c6c2c52c7874349e0d0f47e8f9560ae2e847e9da87e881b635bf0fe5"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_plsv2/cell_plsv2_P057_3_S19_C08.csv",
+      "sha256": "2cac4c660c1f422a433a508a4dab83a3d2895c2325da39c540e0d83ae89aca63"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eocv2/cell_eocv2_P058_1_S15_C07.csv",
+      "sha256": "422e1fca16130365164ebe5e10da2b38e58d5e10f2c5884a91c7711c7df4a79e"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eisv2/cell_eisv2_P058_1_S15_C07.csv",
+      "sha256": "a35da6534df17dcd821dc8b419c1ef9119244ee8234da8f5cd043688a2040c03"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_plsv2/cell_plsv2_P058_1_S15_C07.csv",
+      "sha256": "4ca6493f69d5b0ea709f23242a6f1cb7055a902d8c67bc3dc66ea2e83bee3f4c"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eocv2/cell_eocv2_P058_2_S18_C06.csv",
+      "sha256": "615adbe506517dce93f6cfc018345241bdc30d22ee4cbf1521d965b137c3577d"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eisv2/cell_eisv2_P058_2_S18_C06.csv",
+      "sha256": "050d87105cf3f3713dbb79a2e51afb17a86839cd906ca9fa3102c0137a1b18f5"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_plsv2/cell_plsv2_P058_2_S18_C06.csv",
+      "sha256": "78d100f9d7c0ecc08d313ea552b910fc2373a8e2d08fc18442a6efa84ecb64db"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eocv2/cell_eocv2_P058_3_S19_C06.csv",
+      "sha256": "9707c4f3e4db5d34ad4c002e02296baac6ed3ab4e22a245e4b0d73cc6cac91f9"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eisv2/cell_eisv2_P058_3_S19_C06.csv",
+      "sha256": "0ff36ea147fb95361abcf87b9e54f73bce7c4c04bfef45e8f9a0463e54b458f5"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_plsv2/cell_plsv2_P058_3_S19_C06.csv",
+      "sha256": "c7a100d7be7e87410663867ce9d6c32c830bc69a1131e6a4f2ab7622453878e7"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eocv2/cell_eocv2_P059_1_S15_C06.csv",
+      "sha256": "19b52c0bd317666fb5ba051c4c84078d44b7e156a3a084101078694081b5ca26"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eisv2/cell_eisv2_P059_1_S15_C06.csv",
+      "sha256": "d7c44df9ff12fb93c996ca5f6941be068c01de38b6d15d01ed10f3fe6a1ead8d"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_plsv2/cell_plsv2_P059_1_S15_C06.csv",
+      "sha256": "9a640fa45bdd0597b0cfe888e2a94b8c572a86dcdf9135b531184ebf71cc3e55"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eocv2/cell_eocv2_P059_2_S18_C04.csv",
+      "sha256": "344d1ccb49732a708e3417c6f851438c674fffdce832d13ca83fe14effcfccee"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eisv2/cell_eisv2_P059_2_S18_C04.csv",
+      "sha256": "383407f22f39f2b2d7d13edb6223fd25dfa394991aef23c06436bbdc131ed660"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_plsv2/cell_plsv2_P059_2_S18_C04.csv",
+      "sha256": "e2e1a723158d66012418999c6ae2d76d0ed6cb046b9fb8d28b2fc22280e2c993"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eocv2/cell_eocv2_P059_3_S19_C04.csv",
+      "sha256": "2cf607e4af5ed1e5a29429dc6ff85d4fb1afe59083ad6f73a7d228c8af07d664"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eisv2/cell_eisv2_P059_3_S19_C04.csv",
+      "sha256": "4c84a937533906e8e1e4b7daff12bf3bc72228ea669485bc9f99d8e89a884256"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_plsv2/cell_plsv2_P059_3_S19_C04.csv",
+      "sha256": "6c126542339186ef40b89b793d9a5e193ed4cb8a05341626e3e2902352584b95"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eocv2/cell_eocv2_P060_1_S15_C03.csv",
+      "sha256": "51837577faf6e2ffd889184ade0e8dfe9792052102f6273e8d9047946be01542"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eisv2/cell_eisv2_P060_1_S15_C03.csv",
+      "sha256": "b07a2fafc4d088eb978ec77ed2ce34b926cabbbd56501d87cf3e8f0d85a5861a"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_plsv2/cell_plsv2_P060_1_S15_C03.csv",
+      "sha256": "aa1e180caebadc147d1aa3df04ec06c346b0b6233b16b2da68ea674a7199fc31"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eocv2/cell_eocv2_P060_2_S16_C01.csv",
+      "sha256": "c4756c5bc5015fbe4b03e07d8740a755cd316e239f681f3ade72dde8c3c74435"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eisv2/cell_eisv2_P060_2_S16_C01.csv",
+      "sha256": "118ce090800fdb646fdc02f47452507416f473511cda4c5ca1defbf116648cbe"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_plsv2/cell_plsv2_P060_2_S16_C01.csv",
+      "sha256": "13de4c86dd4c8dac16859429db414c6449d5fbf5401a62d5662e93d59edbc262"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eocv2/cell_eocv2_P060_3_S19_C00.csv",
+      "sha256": "2d0bf1cc3a8e443869300b580724e8e9fb56d01ca141711b1411940b20e2efd9"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eisv2/cell_eisv2_P060_3_S19_C00.csv",
+      "sha256": "d17f9ff7fe4313a801c7e37bad0a7fed753905e7bfd474660316a304960d4cd8"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_plsv2/cell_plsv2_P060_3_S19_C00.csv",
+      "sha256": "d2d1ddf8e07d0a1f11c5ad02bd616cb126eb75038e85c1c4034777aa7dae63c4"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eocv2/cell_eocv2_P061_1_S16_C09.csv",
+      "sha256": "3ff3509c8a63827c3d58ee40f3d0b23f5c4eea305fefc7cec921f3278b7f6e5d"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eisv2/cell_eisv2_P061_1_S16_C09.csv",
+      "sha256": "e013222b34cfed2294f2632a90ec0bb8a0b1068bad18ec13e4eb048ca58dd99f"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_plsv2/cell_plsv2_P061_1_S16_C09.csv",
+      "sha256": "8151b18287befc5caaaf1ab3748d6b595138738e70069f5a43f6ee43cf2997fe"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eocv2/cell_eocv2_P061_2_S17_C09.csv",
+      "sha256": "3d85053adc8e7bd8667daf94d266e14426a32200404d357dd5adb3d0952b2834"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eisv2/cell_eisv2_P061_2_S17_C09.csv",
+      "sha256": "150ce276616ef96b0ee74bbba73aff9d52932cd66664f9100dfb991225002910"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_plsv2/cell_plsv2_P061_2_S17_C09.csv",
+      "sha256": "1091cdabe33755e0f481d85a000f932decc9d763a5a244b5185fd877db091ead"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eocv2/cell_eocv2_P061_3_S18_C09.csv",
+      "sha256": "efff0279a130704ba0a9f3ce3a2efea534be82db8f3edb5b9f0b48c0bf5f3acc"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eisv2/cell_eisv2_P061_3_S18_C09.csv",
+      "sha256": "07c12789c32862009bd3458da2c802828d546cc28441e4d52d8dcea897dfb39a"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_plsv2/cell_plsv2_P061_3_S18_C09.csv",
+      "sha256": "9c9e6399f09f8943fed0d2bbdc0543cc9e646a2aa1f6a45eea88864004303538"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eocv2/cell_eocv2_P062_1_S16_C07.csv",
+      "sha256": "58645d32141490945e5c0b76ee6a05a2155d51b3d89846f8f59f2f35d4c05fbb"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eisv2/cell_eisv2_P062_1_S16_C07.csv",
+      "sha256": "493e6981f845c8135cc91eea655ce4d788907320a0ccd1986c8030627a8673ce"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_plsv2/cell_plsv2_P062_1_S16_C07.csv",
+      "sha256": "5ca5f2886216ea9c168d9ec9db4a1bdbea75c19285b0590eae3b9f8661b894ed"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eocv2/cell_eocv2_P062_2_S17_C07.csv",
+      "sha256": "297762f99bcd98717e1c083a6d72468252f7f8c825f6b8438a7fd27993ef56ac"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eisv2/cell_eisv2_P062_2_S17_C07.csv",
+      "sha256": "2c90463c5d9932ffe17866921a0206518a0b67f3bc8cd045c99fc5a1f2494237"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_plsv2/cell_plsv2_P062_2_S17_C07.csv",
+      "sha256": "74c2c1d7643d0fefdde720ff83e61e388ba4de846a2fc89b16ac4931f0ba57e6"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eocv2/cell_eocv2_P062_3_S18_C07.csv",
+      "sha256": "a7c370e9d5103c53ce238a0c615fc9c64c78a07f2ea86d45f72cffeabdcdf1a4"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eisv2/cell_eisv2_P062_3_S18_C07.csv",
+      "sha256": "c6f5d3ba6cbf79fdf904dff06af3616e56777a46a61808098eb2c34b64041fd4"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_plsv2/cell_plsv2_P062_3_S18_C07.csv",
+      "sha256": "d88a4cdd94e2408228d31af4b23be656d8d45a23466f9a8a2c813bfa751c0c4a"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eocv2/cell_eocv2_P063_1_S16_C05.csv",
+      "sha256": "b05fe0e75a9e4781189099010979b678fda9150fa17a6fe139977ce1882dcb94"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eisv2/cell_eisv2_P063_1_S16_C05.csv",
+      "sha256": "592444844eb6b963610e97d716bf21762e15791b260d9710dd7ab494188162d8"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_plsv2/cell_plsv2_P063_1_S16_C05.csv",
+      "sha256": "add2bef8dbda16caff74f2c0ac80d3ea753014e055fa4eb12c32d4a8b817d170"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eocv2/cell_eocv2_P063_2_S17_C05.csv",
+      "sha256": "63bdf4c36fa543a796ab4a2eb73d0c64530ac3ca6e16dfbc0eb893f01d5b9317"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eisv2/cell_eisv2_P063_2_S17_C05.csv",
+      "sha256": "7e59203ed179e21e931e6669051447b3737fb12322ee866e57a0af65fe38dfd5"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_plsv2/cell_plsv2_P063_2_S17_C05.csv",
+      "sha256": "99f8d7a1102679f83c371a0f2914c48259cc3a68faa381d46f09807689a93ccb"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eocv2/cell_eocv2_P063_3_S18_C05.csv",
+      "sha256": "c7c3b6728c2ca6d53b1cfafe023c5aff825caac79a15ae0cd7249b89a4f1b50b"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eisv2/cell_eisv2_P063_3_S18_C05.csv",
+      "sha256": "3669b23985fb07d16d6fe6263bf0257a02c4157f598f96df8ce1e3b76d26f348"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_plsv2/cell_plsv2_P063_3_S18_C05.csv",
+      "sha256": "d4f1997313a3769037317025495e1cec7e0be4a4a1e204aa2af123dbfe7a89ad"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eocv2/cell_eocv2_P064_1_S17_C01.csv",
+      "sha256": "b1420639eb92cd265bf376d9ee370d3e121f743ab7b1a650a5c59a5e50b9199e"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eisv2/cell_eisv2_P064_1_S17_C01.csv",
+      "sha256": "d5d5eccbfc0943876eb86f3457e94ebab74767aeb61d343a6e68130ea0fe538f"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_plsv2/cell_plsv2_P064_1_S17_C01.csv",
+      "sha256": "91c7647eafd6ea0ae4f6e4e37e7e9a71c1479ddb60d5c614b24b3f01e991bf93"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eocv2/cell_eocv2_P064_2_S18_C01.csv",
+      "sha256": "2ba941f27df9deb2fa5f1e80e8553a45371dcf8236bdbb65fc519443bd468f33"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eisv2/cell_eisv2_P064_2_S18_C01.csv",
+      "sha256": "f9fc79b41f54aec42d1bacc4f8be03442bb8bbc9d5ae2ee9033b1e2fb996bf48"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_plsv2/cell_plsv2_P064_2_S18_C01.csv",
+      "sha256": "cc02d8748881d2e59d4283b7cca34c297343d778989bbf37eb85e702a2783d56"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eocv2/cell_eocv2_P064_3_S19_C01.csv",
+      "sha256": "4fb6de5277a193b662436d04cc9cbe6f0d37896fa533cdc1783a916bbca00594"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eisv2/cell_eisv2_P064_3_S19_C01.csv",
+      "sha256": "f9cfc12eab880ee64b8a5f9cfd7da121ae6912d505c137c660955ac88a288d92"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_plsv2/cell_plsv2_P064_3_S19_C01.csv",
+      "sha256": "7b4ab880b6a3001ee1de3aa43153e708e33e9913bffe039b2e5d7733c6331fa6"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eocv2/cell_eocv2_P065_1_S01_C03.csv",
+      "sha256": "3ff47352d2fd6fbabbf504f33594c0e88865275597815ce3e66a8daa6b6865d0"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eisv2/cell_eisv2_P065_1_S01_C03.csv",
+      "sha256": "31e2777e7277496395b7bcb691d1f8ad026a4be19034fddce1cab94ad625f5a8"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_plsv2/cell_plsv2_P065_1_S01_C03.csv",
+      "sha256": "f3d0a3919d6c2ea2f632673ea9b4042e289c5470105853a24e82eb5d0693752f"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eocv2/cell_eocv2_P065_2_S03_C02.csv",
+      "sha256": "63573907960581a61daf5de70cfc7592342968caa730e77bdc9d9f70565b4888"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eisv2/cell_eisv2_P065_2_S03_C02.csv",
+      "sha256": "e559a6c06e1e2f341031ca750d9ecc9e075b989e55cbc03998c207ded4e9e37a"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_plsv2/cell_plsv2_P065_2_S03_C02.csv",
+      "sha256": "0713f264719871a2a0c07185ce0769f155b46ffc7a2bc8826ceb10b608682eb8"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eocv2/cell_eocv2_P065_3_S04_C02.csv",
+      "sha256": "ff789feb74e868843a0d454b46e27a6f270fdbcd20762fee2f6baec90e323e10"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eisv2/cell_eisv2_P065_3_S04_C02.csv",
+      "sha256": "867a3b734275c566f0f7fce0ba7cd5c9cc9cde4649f540ad22d69f38150c2287"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_plsv2/cell_plsv2_P065_3_S04_C02.csv",
+      "sha256": "7854d72c314bd254ba33cd19a67ff0b7326ef141a9997b1f76769a5caa642e13"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eocv2/cell_eocv2_P066_1_S02_C03.csv",
+      "sha256": "5d2e4daa24941d8167cde2a47d3b8bc784c4bfaf220774fbacf75aa5d9418167"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eisv2/cell_eisv2_P066_1_S02_C03.csv",
+      "sha256": "34fccc585f9a076c66b2d34347fe2266740532bf047825935224bb5514faeef7"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_plsv2/cell_plsv2_P066_1_S02_C03.csv",
+      "sha256": "f39614f0edca63434214c7aee75bb1255937599ae7b61713267ad61713b06062"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eocv2/cell_eocv2_P066_2_S03_C03.csv",
+      "sha256": "b36064396900c90475c653735638fc3469d9efedc7e8ec8c95ee5e3acd488c0c"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eisv2/cell_eisv2_P066_2_S03_C03.csv",
+      "sha256": "92faf9423bfb27c64f9b9aa2953aab28d5bb500dcce49447dd1fd3d238de0538"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_plsv2/cell_plsv2_P066_2_S03_C03.csv",
+      "sha256": "6379631f54e121635279d234049bf528427981bea50b931247b0c372c68257bf"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eocv2/cell_eocv2_P066_3_S04_C03.csv",
+      "sha256": "60ed6c74e9f86162b3e175a4e29a9cfbd89480f06c4989b65f9c3528f489f9ba"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eisv2/cell_eisv2_P066_3_S04_C03.csv",
+      "sha256": "a304edce559953767df121c6a300baad53c8094d17f018883ae052d304fcbb14"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_plsv2/cell_plsv2_P066_3_S04_C03.csv",
+      "sha256": "85a53de993717f15b1bfaf9877202cf4140340f44ab015a729c63b60b39d6edd"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eocv2/cell_eocv2_P067_1_S01_C02.csv",
+      "sha256": "bc44d297d0f39425493e097124cb4882fac504af46e1f1772a70fe4916da488d"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eisv2/cell_eisv2_P067_1_S01_C02.csv",
+      "sha256": "f87aa477094e08c4f6d2c0d8e63bb508bfaea05ce164f8dd752dd9d0316187e5"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_plsv2/cell_plsv2_P067_1_S01_C02.csv",
+      "sha256": "7b24b5e97abd328da7b6c3522ee471d0abc2847ba4b020a5c5a71c2bd9dab6bf"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eocv2/cell_eocv2_P067_2_S02_C02.csv",
+      "sha256": "56f5fbbdaa3ef28741d4b4e1acbdd9cff344167e47c892fbe515b68f5570cd75"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eisv2/cell_eisv2_P067_2_S02_C02.csv",
+      "sha256": "b78f84fb5ce8c6c0f0e10ba520523ca74ccbc8bceb3ead76d6c4f7464358d3cb"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_plsv2/cell_plsv2_P067_2_S02_C02.csv",
+      "sha256": "6bbd9e289a290ec347d18db7d33b41bab9fb76f3248fefbb8bff415211daa6b9"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eocv2/cell_eocv2_P067_3_S05_C01.csv",
+      "sha256": "a369216cfd464f8fa7e47c2955cb8c73f6f0fcf9ae931fc5ceb7bb0bb7accdfc"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eisv2/cell_eisv2_P067_3_S05_C01.csv",
+      "sha256": "60c2093934943be0064997753187539f730542ec918322a22c5df25297a78157"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_plsv2/cell_plsv2_P067_3_S05_C01.csv",
+      "sha256": "d495cb0c293494b6dfadee8a4c804cd362efa410f268a492c25282b18ece14ec"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eocv2/cell_eocv2_P068_1_S06_C03.csv",
+      "sha256": "62e51a80e433b13c8f8533d5b73b6187513ff707c04416c6c966e7c59a64fe59"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eisv2/cell_eisv2_P068_1_S06_C03.csv",
+      "sha256": "6475e6b1ab940d316bc0e1c0e49cf69632243d4b57d708b1914d30127ecd59c1"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_plsv2/cell_plsv2_P068_1_S06_C03.csv",
+      "sha256": "6e3937eb074df0f9194914de062460e19095945a6375bbfd515a0e461a075885"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eocv2/cell_eocv2_P068_2_S07_C03.csv",
+      "sha256": "e4c807ad135c786d0265757c583f3297dd808c7fcc0f895212602c02e56cea44"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eisv2/cell_eisv2_P068_2_S07_C03.csv",
+      "sha256": "5c7ba942c504e31e042a3ccf5accf884805ef312daf2b75022875914f7825f26"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_plsv2/cell_plsv2_P068_2_S07_C03.csv",
+      "sha256": "703cded4d14e577c5d00bdf9a879564c665ad30b1feef45eead342e33416b0ee"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eocv2/cell_eocv2_P068_3_S08_C03.csv",
+      "sha256": "e3f1e0fe6de649f53c67445fd266b34cad953cb010aa24944d33714dc6b67911"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eisv2/cell_eisv2_P068_3_S08_C03.csv",
+      "sha256": "b8bae956639cccf3a9d8b7a9597b9d52c438809bb1e63a972c854f0858426dc0"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_plsv2/cell_plsv2_P068_3_S08_C03.csv",
+      "sha256": "61a5f3c7505b4ea7ed794e9ec492af09696496a3423a0e9d7fc23761294b26ca"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eocv2/cell_eocv2_P069_1_S08_C02.csv",
+      "sha256": "237db41bf530f8fbf95852f6cc88b31998e2c5e16b489aa6b4ac1829667a9aad"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eisv2/cell_eisv2_P069_1_S08_C02.csv",
+      "sha256": "f43269a6cb52038e06af2b9ef2a5fd62a4b55653bfb82e0a7c6d59d1b41aa146"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_plsv2/cell_plsv2_P069_1_S08_C02.csv",
+      "sha256": "da0324c0b57fb3686851ebd9ff43cb67cbfe64cf535f0bc0dc604838c2d4728e"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eocv2/cell_eocv2_P069_2_S09_C02.csv",
+      "sha256": "d2b9e7d7b9ee05f001b7a7ecd99e687f93628b3ca94dffedbf69270c7bccefbc"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eisv2/cell_eisv2_P069_2_S09_C02.csv",
+      "sha256": "91a766e958438e9933a4aad769316dd41d808643bc8dc686f39998d758122c72"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_plsv2/cell_plsv2_P069_2_S09_C02.csv",
+      "sha256": "377ebb4c81dfc85089ca20d35c22e3310dbd2de3a5bb3ff9b1ccf208528a69e3"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eocv2/cell_eocv2_P069_3_S10_C01.csv",
+      "sha256": "118569065973b66cc1e4dbb45377661c1db1904af5919a69173d4646777f05c0"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eisv2/cell_eisv2_P069_3_S10_C01.csv",
+      "sha256": "dd2b74d9ea49559043253f47ed8f090322597820e9317d704820feae440d04c0"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_plsv2/cell_plsv2_P069_3_S10_C01.csv",
+      "sha256": "da4711494f203adc95875bc8e8fd5d089b229aae0f16380c99caa2b9a0c2bb3a"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eocv2/cell_eocv2_P070_1_S06_C02.csv",
+      "sha256": "5e43e7ae0d68b50fe3d51fec4102f6f7c7ef11fafda70a7d9593128632ef81bb"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eisv2/cell_eisv2_P070_1_S06_C02.csv",
+      "sha256": "76a67e73c343724a8fb54292fcb944679a25cd9b6cb674301e5b28ba6d887bce"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_plsv2/cell_plsv2_P070_1_S06_C02.csv",
+      "sha256": "c5fb489a04b5509dfb49fbdee2ea883f15dfe239ef35a8c57d1dbdee5bac1cd2"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eocv2/cell_eocv2_P070_2_S07_C02.csv",
+      "sha256": "2e86d9a8c123fc33bb364321416269441ad44343e6c40c288c4ed42fca001ae2"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eisv2/cell_eisv2_P070_2_S07_C02.csv",
+      "sha256": "1085fa8be6e9f06cd636af8d92b92242d6ef423ba4bfdcd977564d2cf49e7917"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_plsv2/cell_plsv2_P070_2_S07_C02.csv",
+      "sha256": "fb40cfb98f32464aef5c689af82b4a00e416230160aae4d053526ed2f8a2e35a"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eocv2/cell_eocv2_P070_3_S09_C01.csv",
+      "sha256": "344c67c3b8d67d05e35a7bf92bac46ac387440641f88ab974686a164d85aa12b"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eisv2/cell_eisv2_P070_3_S09_C01.csv",
+      "sha256": "22de91d4e76efb629f7d86f12747c71ac2826df3802cec3655f4bf038687375b"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_plsv2/cell_plsv2_P070_3_S09_C01.csv",
+      "sha256": "86342640216098829b11e2e27d072f9aef7e59380e5b50fe55635df17210985e"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eocv2/cell_eocv2_P071_1_S11_C03.csv",
+      "sha256": "9c9fb637b279620723fab2c50e6d4c7e603154d39c6d4a3f8c2f696792f189a7"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eisv2/cell_eisv2_P071_1_S11_C03.csv",
+      "sha256": "c627b1726ed178f37bb164dc89a97eee94dca62afd267bc7b40449dcb0e08c73"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_plsv2/cell_plsv2_P071_1_S11_C03.csv",
+      "sha256": "9d9f94b944b97d1c44e7690fbc96d022d0addeb2f2d06535d136c7e08d0fe64a"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eocv2/cell_eocv2_P071_2_S12_C03.csv",
+      "sha256": "b3b738a6f49bffe235ee7f9e33252fd3b144ffa2b956209f0528ff398ac46ce7"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eisv2/cell_eisv2_P071_2_S12_C03.csv",
+      "sha256": "03cfd50fed9407ea9a545b1843793a54afffa7c4d0ea7581a96f72d6d8964106"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_plsv2/cell_plsv2_P071_2_S12_C03.csv",
+      "sha256": "ed1a4ed7738b426b88903f01649c207e2b04ed0594d06fe91d2a1e2e318dc636"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eocv2/cell_eocv2_P071_3_S13_C03.csv",
+      "sha256": "348e2f521ff43480c5c12695212f756d9e60f2915812e0007d94abd78a9c0b00"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eisv2/cell_eisv2_P071_3_S13_C03.csv",
+      "sha256": "a667e22990bb30e01bb34aa059d8857f2bd2b29cf87f22199f6059c29389e769"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_plsv2/cell_plsv2_P071_3_S13_C03.csv",
+      "sha256": "1706ab28dd11e0b3d3d89c3213fc7227f046bf005ba39969378f126fe0fa1964"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eocv2/cell_eocv2_P072_1_S10_C07.csv",
+      "sha256": "2d8e6c8ecce771d146c4df66f3c7d22d19184f5a2d36b8191a46f87e279012a2"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eisv2/cell_eisv2_P072_1_S10_C07.csv",
+      "sha256": "77b22db9df66a863761c51da25769036e05da25f5e607fda1491b588db332889"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_plsv2/cell_plsv2_P072_1_S10_C07.csv",
+      "sha256": "9424b5b8e1718cb3be2b2506c21a64d01a374c8886a8f4bd4cc337446f6ebe72"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eocv2/cell_eocv2_P072_2_S13_C02.csv",
+      "sha256": "fc4995551deb4a60c2fc8c44eae7f2ea8bb77f0f4717cb9d099996da13439e8c"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eisv2/cell_eisv2_P072_2_S13_C02.csv",
+      "sha256": "832d62db633791f91b9c8f3ffb4cad4c3fa0d94fedb6931e31e702c8896b0e5d"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_plsv2/cell_plsv2_P072_2_S13_C02.csv",
+      "sha256": "37ba808508e36061720ce7495f66bb3295ec573ed3e42c849eed79f036f5178d"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eocv2/cell_eocv2_P072_3_S14_C02.csv",
+      "sha256": "2c3ba33978991d926dd789874f020515aa9926cc44091c002f879dd52975735c"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eisv2/cell_eisv2_P072_3_S14_C02.csv",
+      "sha256": "63a96598d96825acf32d5baa2c552df391876f82a624ee4f7173828d80b4f6ca"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_plsv2/cell_plsv2_P072_3_S14_C02.csv",
+      "sha256": "0e8a4d4d7263a51ea79eb2f167b47f79e3f10107408db688b1cb2cc5ee39aae8"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eocv2/cell_eocv2_P073_1_S11_C02.csv",
+      "sha256": "2fd1c6602a46f3bca8ee6390a822bc7b70cf5c47faa417abd8a400c59d990542"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eisv2/cell_eisv2_P073_1_S11_C02.csv",
+      "sha256": "653a31758863f98c02bc2affbbb4dbea19324b287c531d83fb7fc37216f04f6f"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_plsv2/cell_plsv2_P073_1_S11_C02.csv",
+      "sha256": "51576dbb529e19c255aedf0e2077da5a3bb30accc69eda319723938b9106527c"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eocv2/cell_eocv2_P073_2_S12_C02.csv",
+      "sha256": "4dcdfb8dea85c86d490b437d8fcfac49ec6c1aa241023945fc11846901d2de3a"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eisv2/cell_eisv2_P073_2_S12_C02.csv",
+      "sha256": "c8c0d9b05940153904378a2766786df7406ed0310bf99c11bd26b0df245d41d5"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_plsv2/cell_plsv2_P073_2_S12_C02.csv",
+      "sha256": "41ff91b57716f81267727145537e7be4193abd4d0b5af624a71223ce44300b6e"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eocv2/cell_eocv2_P073_3_S14_C01.csv",
+      "sha256": "e2bd06f23e4fb27aa12b1401b4d9afbda5b9c4ad45dac2c4bcc9a1ccac4e6120"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eisv2/cell_eisv2_P073_3_S14_C01.csv",
+      "sha256": "1318687271c76d7384d4e90a687cdfd6aed587ce6a57776460e8f10c26fd76c2"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_plsv2/cell_plsv2_P073_3_S14_C01.csv",
+      "sha256": "23ddac5ba0578c1ad6aeee5cfd18c5bda410d5e07ede2f9c9eaf3067055e8938"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eocv2/cell_eocv2_P074_1_S17_C03.csv",
+      "sha256": "400a5bc887aec32b530ba56720172486eaf67b4875209c5663264abcaa2e6177"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eisv2/cell_eisv2_P074_1_S17_C03.csv",
+      "sha256": "78d1629ee0315e9d79d84b2362d91b189267a071309293fa9f43488fc9c697dd"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_plsv2/cell_plsv2_P074_1_S17_C03.csv",
+      "sha256": "c3ac9c8ffc81d3a7414d7200ac6dee215940784d414df23ba28bba3f112ad397"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eocv2/cell_eocv2_P074_2_S18_C03.csv",
+      "sha256": "b4293f695ba9d20200fee1ce2b6750a480b868233053168cf93cac4f4995e231"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eisv2/cell_eisv2_P074_2_S18_C03.csv",
+      "sha256": "039ffa887dd0d24e39b822ea172050905d02a1fd6f7b8a8cc7b429f7c66ba9e4"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_plsv2/cell_plsv2_P074_2_S18_C03.csv",
+      "sha256": "8f6037bade0e2713aa15183661d4f66d80d55c6ee52245a29a8f8e1a1ca9d84a"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eocv2/cell_eocv2_P074_3_S19_C03.csv",
+      "sha256": "a4f8c0e76dada8eebe9962e38537cd7be3cd14b107d4632de0b63fabe7f190ee"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eisv2/cell_eisv2_P074_3_S19_C03.csv",
+      "sha256": "917d49ef3342e24ce4c4520c34cfa490e96b2e40357b541dc6aa7e01714f3184"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_plsv2/cell_plsv2_P074_3_S19_C03.csv",
+      "sha256": "9c9dd346895a85b077ff448a8cf1acf9f7e4906fa229773a6d7f76970bef9b1e"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eocv2/cell_eocv2_P075_1_S16_C03.csv",
+      "sha256": "17b14110f8678064fc00fccac9bbdaa9cd8318dbe2f0af195fe5f1fa544bfeb1"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eisv2/cell_eisv2_P075_1_S16_C03.csv",
+      "sha256": "315c46ec3cb4409321e17ac73e2b02e3bbdc8a0b8e09f18b42d20a3aca32a6cf"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_plsv2/cell_plsv2_P075_1_S16_C03.csv",
+      "sha256": "ecf5579fdfc012274d06b28892bb4db2d7e9ebf6f4d7cd1b67ddea58ee4fee03"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eocv2/cell_eocv2_P075_2_S18_C02.csv",
+      "sha256": "641c9781c2b3c3f17d53a4e0eab9fafbde8518c6ea2431582091281abac05e48"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eisv2/cell_eisv2_P075_2_S18_C02.csv",
+      "sha256": "555151108246eaa7507b61ae5f8860eaf76758b2b0fe71c92e6a1d390dc94777"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_plsv2/cell_plsv2_P075_2_S18_C02.csv",
+      "sha256": "3052b42bef61f99546ffb21e57827efe7c606c300fb36700b25596a348e1a54b"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eocv2/cell_eocv2_P075_3_S19_C02.csv",
+      "sha256": "0b5310666f81859fb082d17bca433d0bb795d1e933f771ce8b8945d1059faa93"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eisv2/cell_eisv2_P075_3_S19_C02.csv",
+      "sha256": "138250c9865794992f79896eaa8f549945490345d2fe594ba432b928fd305010"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_plsv2/cell_plsv2_P075_3_S19_C02.csv",
+      "sha256": "17c575f6927ccaf0487ce5642a53e53bb342d9d4ec72174920baa5685e2822e6"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eocv2/cell_eocv2_P076_1_S15_C04.csv",
+      "sha256": "ff8ae57c86d60a20b8a2b93aadeb96aed4e51adc40abfb111f027b2a8ce61e77"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eisv2/cell_eisv2_P076_1_S15_C04.csv",
+      "sha256": "f483e915b03d354ec51b33514c67c303b46db5e4167a2e0fe53d71ff931803b3"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_plsv2/cell_plsv2_P076_1_S15_C04.csv",
+      "sha256": "32526cf064f645624c57463342f6d0be5ad88ad9eeeb83a00645678428f6a142"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eocv2/cell_eocv2_P076_2_S16_C02.csv",
+      "sha256": "b396d8f734d0b69dc8fbc7645edcfe879a5c22e619dac8928cedb20a27888401"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eisv2/cell_eisv2_P076_2_S16_C02.csv",
+      "sha256": "115967be3ad6ab90afb9b68b0f975355a940215dafd174e831b69ee40790aac8"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_plsv2/cell_plsv2_P076_2_S16_C02.csv",
+      "sha256": "c2f6664822fc0e6cd9f4b8e6864cf7f138bc33828fca846f6ed83db9b7835292"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eocv2/cell_eocv2_P076_3_S17_C02.csv",
+      "sha256": "f0368ad596a0ecaad53f787a43f95a6845d99b5fac1a9af42332013798d682d1"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_eisv2/cell_eisv2_P076_3_S17_C02.csv",
+      "sha256": "fb01f787a1d669546d0fb06507139d9cf7573ffae7ecf24547332185584a1ffd"
+    },
+    {
+      "path": "~/battery-data/kit/extracted/cell_plsv2/cell_plsv2_P076_3_S17_C02.csv",
+      "sha256": "4389e1f4670f85e1308401c1eda38016cc84bb6a7443379e6c543a02b9437e4f"
+    }
+  ],
+  "n_cells": 228,
+  "n_rows": 3768,
+  "prediction_clock": "elapsed_days at target EOC timestamp; other electrical inputs historical",
+  "n_inferred_start_violations": 0,
+  "n_electrical_features": 44,
+  "audited_features": [
+    "cu_ce",
+    "cu_ee",
+    "cu_ocv_start",
+    "cu_ocv_end",
+    "cu_soc_start",
+    "cu_soc_end",
+    "cu_t_start",
+    "cyc_ce",
+    "cyc_ee",
+    "cyc_ocv_start",
+    "cyc_ocv_end",
+    "cyc_soc_start",
+    "cyc_soc_end",
+    "cyc_t_start"
+  ]
+}

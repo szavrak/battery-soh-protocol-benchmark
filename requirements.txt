@@ -1,0 +1,11 @@
+# Python 3.12. All reported runs used the CPU.
+numpy==2.3.5
+pandas==2.3.3
+openpyxl==3.1.5        # read-only KIT data-dictionary extraction in the provenance audit
+scipy==1.17.1
+scikit-learn==1.8.0
+torch==2.12.0          # CPU build; e.g. via conda-forge, or `pip install torch==2.12.0 --index-url https://download.pytorch.org/whl/cpu`
+statsmodels==0.14.6
+xgboost==3.2.0
+lightgbm==4.6.0
+flaml==2.6.0            # only used by scripts/oxford_run_loco.py's optional AutoML run (Kadem & Kadem reproduction)

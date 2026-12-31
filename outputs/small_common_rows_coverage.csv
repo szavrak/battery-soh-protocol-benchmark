@@ -1,0 +1,6 @@
+dataset,arm,n_cells,native_unique_rows,common_unique_rows,excluded_warmup_rows,max_target_roundoff_pp
+oxford,saved_config_replay,8,518,486,32,7.369796250600302e-06
+oxford,grouped_inner,8,518,486,32,7.369796250600302e-06
+nasa4,stored,4,628,612,16,7.55015847175855e-06
+nasart,stored,11,1316,1272,44,7.612094535147662e-06
+calce,stored,4,3776,3760,16,7.568751456688005e-06

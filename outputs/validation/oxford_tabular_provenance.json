@@ -1,0 +1,23 @@
+{
+  "script_sha256": "2a45c879b6c875d38bd3d4cca4114e577b535f27d1c22dadad1b060240f0b7ab",
+  "input_files": [
+    {
+      "path": "~/battery-data/oxford/derived/oxford_features_sg11p3.csv",
+      "sha256": "d3d3f62419a6ee8366cc724e45a5abfe371298ba62c0cddea08b584f3bb9c8a1"
+    },
+    {
+      "path": "outputs/oxford/loco_c1dc_sg11.csv",
+      "sha256": "8e222ec955b82dea5c2608e0d627719e597b4ddcc05d7624fa2ba2affb0f67ea"
+    },
+    {
+      "path": "scripts/oxford_run_loco.py",
+      "sha256": "7ad0db5e0be32a2a2dd52f4347e1ac235385d7a95167bd4c8da7ecc9c7e750b5"
+    }
+  ],
+  "arm_definitions": {
+    "saved_config_replay": "refit all 7 training cells at original saved settings; no new selection",
+    "grouped_inner": "original grids; two validation cells rotated as neural runs; refit all 7"
+  },
+  "no_held_out_cell_in_selection": true,
+  "n_jobs": 1
+}

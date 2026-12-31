@@ -1,0 +1,71 @@
+{
+  "tag": "A_N0",
+  "n_bootstrap": 20000,
+  "bootstrap_seed": 20261024,
+  "bootstrap_unit": "protocol; 76 draws; all checkpoints and siblings move together",
+  "inference_scope": "conditional on stored fitted models; no retraining or seed resampling",
+  "n_original_rows": 3768,
+  "n_complete_rows": 3594,
+  "n_incomplete_rows": 174,
+  "script_sha256": "ff89421bccaf071f5893ea6af7b41b6b6c2eb0fc0989699fff01bd6566454419",
+  "numpy_version": "2.3.5",
+  "pandas_version": "2.3.3",
+  "inputs": [
+    {
+      "path": "~/battery-data/kit/derived/kit_parts/ExtraTrees_k1_A_N0.csv",
+      "sha256": "2c6fff9ff62f7b7f7c00ffca0fda67dceb8f735424a12670e637f27640df6cf0"
+    },
+    {
+      "path": "~/battery-data/kit/derived/kit_parts/GRU_k5_A_N0.csv",
+      "sha256": "38ddcae2c03836d535afa3488a0c3facd542f5a22769ccdcd422527072853eed"
+    },
+    {
+      "path": "~/battery-data/kit/derived/kit_parts/HistGradientBoosting_k1_A_N0.csv",
+      "sha256": "19a6702a6a8d9ededb44cee04e028331bcc2e8690c47a88e64eb0a3efc8019b0"
+    },
+    {
+      "path": "~/battery-data/kit/derived/kit_parts/LSTM_k5_A_N0.csv",
+      "sha256": "7121b3ae806b5709eac660ba077e5aa5880a57bdda7eea1c268d8f975bedde84"
+    },
+    {
+      "path": "~/battery-data/kit/derived/kit_parts/LightGBM_k1_A_N0.csv",
+      "sha256": "2c2b4457013830413dd3b6d2a19b8f8dd7ebac6480a05b19d8e1ade7bde1e52c"
+    },
+    {
+      "path": "~/battery-data/kit/derived/kit_parts/MLP_k1_A_N0.csv",
+      "sha256": "e6c9eec53dfdd81233ba3c577e7a706ed216111cd27b4522131342b0cf0cfaab"
+    },
+    {
+      "path": "~/battery-data/kit/derived/kit_parts/RandomForest_k1_A_N0.csv",
+      "sha256": "80301b11695e53d273a86ca304fc7c61a461ae4abe5521da8ad79e1b85385ac4"
+    },
+    {
+      "path": "~/battery-data/kit/derived/kit_parts/Ridge_k1_A_N0.csv",
+      "sha256": "2b9398e6245c824648336164cf7b81aba38247a6806fa904d0a4c147b0bf0f06"
+    },
+    {
+      "path": "~/battery-data/kit/derived/kit_parts/TCN_k5_A_N0.csv",
+      "sha256": "89da2b6546a487d5e4793cfdc97603e26d729797025a52b9ed6c20d9c531fe52"
+    },
+    {
+      "path": "~/battery-data/kit/derived/kit_parts/Transformer_k5_A_N0.csv",
+      "sha256": "0451146ad443cb094cb969a2c0b9b60d5a19c36c565aa15bdaa3ad548aaff947"
+    },
+    {
+      "path": "~/battery-data/kit/derived/kit_parts/XGBoost_k1_A_N0.csv",
+      "sha256": "944ebf3e54309dc10394038587db032ac7ffacb26cb2f8a98e9ac392e36707b3"
+    },
+    {
+      "path": "~/battery-data/kit/derived/cell_cfg.parquet",
+      "sha256": "9435d32ae6524c4b2971a03146c5142acfa316d5fde3e8a48f121ea6fc5758d3"
+    },
+    {
+      "path": "outputs/sigma_within_by_soh_level.csv",
+      "sha256": "54316eab76e6a93bcadb013e2bd309351fffc2ba3209f26ba13934b0aeb46666"
+    },
+    {
+      "path": "outputs/kit_noise_floor_ratio_A_N0.csv",
+      "sha256": "7199fba417fce052555ed056e8c9b5b7e7950a83eb982060420b9d1d72a19d20"
+    }
+  ]
+}

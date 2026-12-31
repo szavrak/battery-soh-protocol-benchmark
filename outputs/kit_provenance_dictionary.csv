@@ -1,0 +1,15 @@
+sheet,field,row,description_cell,description
+EOCV2,timestamp_s,6,J6,"unix timestamp, usually Δt = 2 s"
+EOCV2,cap_aged_est_Ah,23,J23,estimated capacity of the cell if it was to be discharged from SoC = 100.0 to 0.0% (assuming a charging/discharging cut-off current of 0 A). NaN if calculated result is invalid or ΔQ or ΔSoC was do small in the last run.
+EOCV2,coulomb_efficiency,31,J31,coulomb efficiency in the last charge-discharge cycle (if the last run was discharging) or discharge-charge cycle (if the last run was charging). Only calculated after two regular half-cycles. NaN if invalid/can't be calculated.
+EOCV2,energy_efficiency,32,J32,energy efficiency in the last charge-discharge cycle (if the last run was discharging) or discharge-charge cycle (if the last run was charging). Only calculated after two regular half-cycles. NaN if invalid/can't be calculated.
+EOCV2,ocv_est_start_V,33,J33,"OCV voltage before the start of the last run (usually, the cell is idling 5 minutes before the next run starts – the relaxed, filtered terminal voltage is used as the estimated OCV)"
+EOCV2,ocv_est_end_V,34,J34,"OCV voltage after the last run (usually, the cell is idling 5 minutes before the end OCV is used – the relaxed, filtered terminal voltage is used as the estimated OCV)"
+EOCV2,soc_est_start,35,J35,estimated SoC before the start of the last run (usually using SoC[OCV] look-up-table using ocv_est_start_V)
+EOCV2,soc_est_end,36,J36,estimated SoC after the last run (usually using SoC[OCV] look-up-table using ocv_est_end_V)
+EOCV2,cyc_duration_s,39,J39,"duration of the last run in seconds, using the same timed that is used for uptime_ticks. Note that the cycle might be interrupted by pauses (due to faults such as overtemperature, internet failure) or reboots."
+EISV2,timestamp_s,6,L6,"unix timestamp, usually Δt = 2 s"
+EISV2,z_ref_init_mOhm,13,L13,"initial reference impedance in Milliohms for this operating condition, calculated as the average of the impedance amplitudes at 0.2083, 0.5, 2.083, and 10 Hz – in this experiment: typically 15-55 mΩ. Fallback: 75 mΩ"
+LOGEXT,timestamp_s,6,K6,"unix timestamp, usually Δt = 2 s"
+LOGEXT,soc_est,15,K15,"estimated SoC (only rough estimation!! – LUT SoC[OCV, was chg/dischg/avg] in idle, coloumb counting using expected capacity when charging/discharging)"
+LOGEXT,ocv_est_V,16,K16,"estimated open circuit voltage (only rough estimation – low-pass filtered v_raw_V in idle (0.001*new+0.999*old), mix of LUT OCV[SoC] and V-R_est*I when charging/discharging)"

@@ -1,0 +1,8 @@
+{
+  "source": "~/battery-data/oxford/cleanroom/cleanroom_oxford_features.csv",
+  "source_sha256": "fe157d095cf71698f564d3a66359167e571e6111429f2f1eb8eb924db3a56098",
+  "script_sha256": "05e9bdabd28d6b4cf08e4e8311df15401805ad74ff940b3b4c91b40612f41b7d",
+  "target": "100 * current C1 discharge capacity / first-entry C1 discharge capacity",
+  "qualification": "current-measurement probes are diagnostic controls, not prospective estimators",
+  "no_model_selection_on_test_cells": true
+}

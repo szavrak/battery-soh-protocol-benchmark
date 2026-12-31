@@ -1,0 +1,2 @@
+matrix,k,n_folds,sd_paired_diff_median,sd_paired_diff_q1,sd_paired_diff_q3,mde_power80,mde_power50,method_spread,min_two_sided_rank_p
+A_N0,11,76,0.95355148051872,0.6286090909065274,1.0902187311062157,0.30995198468380614,0.2178865623909057,0.9703617035245664,2.6469779601696886e-23
